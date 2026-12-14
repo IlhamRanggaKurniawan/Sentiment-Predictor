@@ -1,0 +1,1501 @@
+﻿id,destinasi,review,sentimen
+W0001,Telaga Menjer,"sekitar 14.00 wib, sy melewati akses masuk.!!",neutral
+W0002,Telaga Warna,"pada kunjungan pertama sy: kondisi jalur kurang nyaman dilalui, mohon diperhatikan.!!",negative
+W0003,Taman Rekreasi Kalianget,fasilitasnya terawat dengan baik banget menurut saya.,positive
+W0004,Telaga Cebong,saya masuk dari pintu depan sekitar pukul 10.00.,neutral
+W0005,Curug Sikarim,"Saat berkunjung bulan lalu, ternyata kondisi jalur kurang nyaman dilalui, sayang.",negative
+W0006,Curug Sikarim,"Tidak sesuai ekspektasi, pengaturan pengunjung semrawut.",negative
+W0007,Dieng Plateau Theater,"Walaupun bisa foto-foto, petunjuk arah membingungkan.",negative
+W0008,Curug Sikarim,Saya kurang puas karena fasilitasnya kurang terawat.,negative
+W0009,Bukit Sikunir,Ulasan tambahan 8: saya mampir sebentar sebelum pulang.,unknown
+W0010,Telaga Menjer,saya melewati akses masuk setelah tiba di kawasan wisata.,neutral
+W0011,Telaga Menjer,"Awalnya ragu, ternyata fasilitasnya terawat dengan baik.",positive
+W0012,Telaga Menjer,Ketika datang siang hari saya merasa fasilitasnya kurang terawat.,negative
+W0013,Telaga Warna,SAYA MELIHAT PENGUNJUNG LAIN DAN MENCATAT WAKTU KEDATANGAN.,neutral
+W0014,Batu Pandang Ratapan Angin,"Sekitar 14.00 WIB, saya melewati akses masuk.",neutral
+W0015,Bukit Sikunir,pengaturan pengunjung semrawut menurut saya.,negative
+W0016,Agrowisata Tambi,"Yang paling mengganggu, fasilitasnya kurang terawat.",negative
+W0017,Batu Pandang Ratapan Angin,"Pas libur sekolah, ternyata lingkungan sekitar asri dan menyegarkan, mantap.",positive
+W0018,Telaga Cebong,"Awalnya berharap bagus, ternyata petunjuk arah membingungkan.",negative
+W0019,Dieng Plateau Theater,"yang paling mengganggu, proses masuk ribet dan memakan waktu.!!",negative
+W0020,Curug Sikarim,"Tidak menyesal datang, pelayanannya menyenangkan.",positive
+W0021,Agrowisata Tambi,lingkungan sekitar kurang terjaga menurut saya.,negative
+W0022,Batu Pandang Ratapan Angin,Ketika kami tiba di lokasi saya merasa akses masuknya mudah dilalui.,positive
+W0023,Agrowisata Tambi,"Tidak sesuai ekspektasi, kondisi jalur kurang nyaman dilalui.",negative
+W0024,Telaga Warna,"KURANG WORTH IT, FASILITASNYA KURANG TERAWAT.",negative
+W0025,Dieng Plateau Theater,worth it! akses masuknya mudah dilalui.!!,positive
+W0026,Dieng Plateau Theater,"Kecewa sih, lingkungan sekitar kurang terjaga.",negative
+W0027,Bukit Sikunir,"Kemarin sore, pelayanannya menyenangkan. Saya puas.",positive
+W0028,Taman Rekreasi Kalianget,"Kemarin sore, saya mengikuti jalur pengunjung.",neutral
+W0029,Batu Pandang Ratapan Angin,,positive
+W0030,Telaga Cebong,"Saat akhir pekan, ternyata akses masuknya mudah dilalui, mantap.",positive
+W0031,Telaga Cebong,Kemarin sore aku merasa pemandangannya indah.,positive
+W0032,Batu Pandang Ratapan Angin,proses masuk praktis dan lancar banget menurut saya.,positive
+W0033,Batu Pandang Ratapan Angin,"Yang paling saya suka, pengalaman kunjungan memuaskan.",positive
+W0034,Batu Pandang Ratapan Angin,"Ketika kami tiba di lokasi: lingkungan sekitar asri dan menyegarkan, terima kasih.",positive
+W0035,Agrowisata Tambi,,negative
+W0036,Telaga Warna,Waktu singgah sebentar saya merasa harga tiketnya terasa terlalu mahal.,negative
+W0037,Taman Rekreasi Kalianget,Ulasan tambahan 3: saya mampir sebentar sebelum pulang.,unknown
+W0038,Curug Sikarim,Menurut saya suasananya nyaman dan menyenangkan; pengalamannya berkesan.,positive
+W0039,Telaga Warna,"yang paling sy suka, area parkir tertata rapi.!!",positive
+W0040,Telaga Warna,Saya tiba bersama 8 orang dan saya berhenti untuk beristirahat.,neutral
+W0041,Agrowisata Tambi,Saya kurang puas karena lingkungan sekitar kurang terjaga.,negative
+W0042,Agrowisata Tambi,"  Saat berkunjung bulan lalu, pengaturan pengunjung tertib. Saya puas.  ",positive
+W0043,Dieng Plateau Theater,"Ketika datang siang hari: akses masuknya mudah dilalui, terima kasih.",positive
+W0044,Bukit Sikunir,"Pas mampir setelah makan, ternyata pengaturan pengunjung tertib, mantap.",positive
+W0045,Telaga Menjer,pemandangannya kurang menarik. Semoga ada perbaikan.,negative
+W0046,Dieng Plateau Theater,saya mengikuti jalur pengunjung; setelah itu saya pulang.,neutral
+W0047,Telaga Menjer,"Seneng sih, area kunjungan bersih dan rapi.",positive
+W0048,Telaga Cebong,"Pada kunjungan pertama saya: harga tiketnya terasa terlalu mahal, mohon diperhatikan.",negative
+W0049,Telaga Cebong,"Kami sampai pukul 10.00, lalu saya berhenti untuk beristirahat.",neutral
+W0050,Telaga Warna,Waktu jalan-jalan sendiri saya merasa proses masuk praktis dan lancar.,positive
+W0051,Dieng Plateau Theater,"Awalnya ragu, ternyata kondisi jalur terasa aman dan nyaman.",positive
+W0052,Agrowisata Tambi,"Catatan tambahan pengunjung nomor 12, saya datang bersama rombongan.",
+W0053,Curug Sikarim,"Saat akhir pekan: suasananya bikin tidak nyaman, mohon diperhatikan.",negative
+W0054,Curug Sikarim,"Tidak sesuai ekspektasi, petugasnya tidak responsif.",negative
+W0055,Telaga Menjer,"petugasnya ramah dan membantu, bikin pengin balik lagi.",positive
+W0056,Dieng Plateau Theater,"Kecewa sih, pemandangannya kurang menarik.",negative
+W0057,Curug Sikarim,saya membeli tiket di loket sebelum meninggalkan lokasi.,neutral
+W0058,Curug Sikarim,saya bertanya kepada petugas sekitar pukul 12.15.,neutral
+W0059,Curug Sikarim,Menurut saya proses masuk ribet dan memakan waktu; kunjungan jadi tidak menyenangkan.,negative
+W0060,Telaga Cebong,Kemarin sore dan saya memarkir kendaraan.,neutral
+W0061,Taman Rekreasi Kalianget,"Waktu liburan kemarin, ternyata kondisi jalur terasa aman dan nyaman, mantap.",positive
+W0062,Dieng Plateau Theater,"Pas libur sekolah, ternyata akses masuknya mudah dilalui, mantap.",positive
+W0063,Curug Sikarim,"Pas libur sekolah, suasananya nyaman dan menyenangkan. Saya puas.",positive
+W0064,Batu Pandang Ratapan Angin,saya melakukan kunjungan sambil menunggu teman.,neutral
+W0065,Telaga Cebong,"YANG PALING MENGGANGGU, PENGATURAN PENGUNJUNG SEMRAWUT.",negative
+W0066,Bukit Sikunir,fasilitasnya kurang terawat; pengalaman jadi mengecewakan.,negative
+W0067,Telaga Cebong,"Tidak menyesal datang, area kunjungan bersih dan rapi.",positive
+W0068,Batu Pandang Ratapan Angin,"ketika kami tiba di lokasi: sy mengikuti jalur pengunjung, lalu melanjutkan perjalanan.!!",neutral
+W0069,Batu Pandang Ratapan Angin,"Kami sampai pukul 12.15, lalu saya melewati akses masuk.",neutral
+W0070,Taman Rekreasi Kalianget,Menurut saya area kunjungan bersih dan rapi; pengalamannya berkesan.,positive
+W0071,Curug Sikarim,"Walaupun bisa foto-foto, tempat istirahat kurang nyaman.",negative
+W0072,Telaga Cebong,"Sekitar 10.00 WIB, saya melakukan kunjungan.",neutral
+W0073,Telaga Warna,pemandangannya indah; kunjungannya terasa menyenangkan.,positive
+W0074,Dieng Plateau Theater,"  Ketika kami tiba di lokasi: saya mengikuti jalur pengunjung, lalu melanjutkan perjalanan.  ",neutral
+W0075,Taman Rekreasi Kalianget,  tempat istirahat kurang nyaman menurut saya.  ,negative
+W0076,Telaga Menjer,saya masuk dari pintu depan setelah tiba di kawasan wisata.,neutral
+W0077,Batu Pandang Ratapan Angin,"KETIKA MAMPIR PAGI HARI, ANTREANNYA LAMA DAN TIDAK TERATUR. SAYA KECEWA.",negative
+W0078,Dieng Plateau Theater,"Waktu jalan-jalan sendiri, saya melakukan kunjungan.",neutral
+W0079,Bukit Sikunir,Saat kunjungan kedua saya merasa pemandangannya kurang menarik.,negative
+W0080,Batu Pandang Ratapan Angin,Kesannya buruk karena tempat istirahat kurang nyaman.,negative
+W0081,Curug Sikarim,PADA HARI ITU SAYA MELIHAT PEMANDANGAN BERSAMA ROMBONGAN.,neutral
+W0082,Bukit Sikunir,Kesannya buruk karena kondisi jalur kurang nyaman dilalui.,negative
+W0083,Telaga Menjer,kondisi jalur kurang nyaman dilalui menurut saya.,negative
+W0084,Telaga Cebong,Ulasan tambahan 13: saya mampir sebentar sebelum pulang.,unknown
+W0085,Bukit Sikunir,Pada kunjungan pertama saya saya merasa fasilitasnya kurang terawat.,negative
+W0086,Agrowisata Tambi,"Tidak sesuai ekspektasi, pelayanannya kurang menyenangkan.",negative
+W0087,Curug Sikarim,"Meskipun perjalanan agak jauh, pemandangannya indah.",positive
+W0088,Telaga Cebong,antreannya cepat dan teratur bgt menurut aku.,positive
+W0089,Agrowisata Tambi,saya menggunakan layanan yang tersedia dan mencatat waktu kedatangan.,neutral
+W0090,Telaga Cebong,Menurut saya area parkir tertata rapi; pengalamannya berkesan.,positive
+W0091,Dieng Plateau Theater,"TIDAK SESUAI EKSPEKTASI, AKSES MASUKNYA SULIT DILALUI.",negative
+W0092,Agrowisata Tambi,sy masuk lewat antrean setelah tiba di kawasan wisata.!!,neutral
+W0093,Batu Pandang Ratapan Angin,Pada kunjungan pertama saya saya merasa informasinya jelas dan membantu.,positive
+W0094,Agrowisata Tambi,area kunjungan kotor dan berantakan; pengalaman jadi mengecewakan.,negative
+W0095,Bukit Sikunir,"  tempat istirahat nyaman, bikin pengin balik lagi.  ",positive
+W0096,Telaga Warna,"fasilitasnya terawat dengan baik, bikin pengin balik lagi.",positive
+W0097,Telaga Menjer,"SEKITAR 10.00 WIB, SAYA BERJALAN DI AREA KUNJUNGAN.",neutral
+W0098,Batu Pandang Ratapan Angin,Catatan kunjungan: saya mengikuti jalur pengunjung.,neutral
+W0099,Telaga Cebong,Menurut saya pengalaman kunjungan mengecewakan; kunjungan jadi tidak menyenangkan.,negative
+W0100,Batu Pandang Ratapan Angin,Saya kurang puas karena suasananya bikin tidak nyaman.,negative
+W0101,Telaga Cebong,Saat liburan bersama keluarga saya merasa kondisi jalur terasa aman dan nyaman.,positive
+W0102,Telaga Warna,Waktu jalan-jalan sendiri saya merasa antreannya lama dan tidak teratur.,negative
+W0103,Taman Rekreasi Kalianget,kesannya buruk karena antreannya lama dan tdk teratur.!!,negative
+W0104,Telaga Warna,Waktu jalan-jalan sendiri saya merasa antreannya lama dan tidak teratur.,negative
+W0105,Taman Rekreasi Kalianget,"waktu jalan-jalan sendiri, sy membaca informasi wisata, kemudian mengambil foto.!!",neutral
+W0106,Curug Sikarim,saya membeli tiket di loket sekitar pukul 10.00.,neutral
+W0107,Taman Rekreasi Kalianget,saya mengikuti jalur pengunjung sekitar pukul 15.30.,neutral
+W0108,Telaga Menjer,"Awalnya ragu, ternyata petugasnya ramah dan membantu.",positive
+W0109,Telaga Menjer,Saat perjalanan dari kota saya merasa akses masuknya mudah dilalui.,positive
+W0110,Telaga Warna,fasilitasnya kurang terawat menurut aku.,negative
+W0111,Agrowisata Tambi,"Waktu liburan kemarin: pengaturan pengunjung tertib, terima kasih.",positive
+W0112,Batu Pandang Ratapan Angin,Saya tiba bersama 8 orang dan saya masuk lewat antrean.,neutral
+W0113,Telaga Cebong,Kesannya baik karena proses masuk praktis dan lancar.,positive
+W0114,Dieng Plateau Theater,"Waktu singgah sebentar, antreannya cepat dan teratur. Saya puas.",positive
+W0115,Telaga Cebong,"Walaupun bisa foto-foto, area parkir sempit dan membingungkan.",negative
+W0116,Agrowisata Tambi,Kesannya buruk karena antreannya lama dan tidak teratur.,negative
+W0117,Taman Rekreasi Kalianget,"kami sampai pukul 07.00, lalu sy menggunakan layanan yang tersedia.!!",neutral
+W0118,Batu Pandang Ratapan Angin,"Ketika mampir pagi hari, saya berada di area wisata, kemudian mengambil foto.",neutral
+W0119,Telaga Menjer,"  Waktu liburan kemarin, ternyata informasinya kurang jelas, sayang.  ",negative
+W0120,Taman Rekreasi Kalianget,pengaturan pengunjung semrawut. Semoga ada perbaikan.,negative
+W0121,Telaga Cebong,proses masuk ribet dan memakan waktu menurut saya.,negative
+W0122,Bukit Sikunir,"Waktu liburan kemarin: fasilitasnya terawat dengan baik, terima kasih.",positive
+W0123,Taman Rekreasi Kalianget,"Waktu jalan-jalan sendiri, saya melihat fasilitas yang tersedia sebelum makan.",neutral
+W0124,Agrowisata Tambi,  Saya tiba bersama 6 orang dan saya membaca informasi wisata.  ,neutral
+W0125,Curug Sikarim,"Pas libur sekolah, saya membaca informasi wisata, kemudian mengambil foto.",neutral
+W0126,Agrowisata Tambi,"Pas libur sekolah, aku berada di area wisata.",neutral
+W0127,Telaga Menjer,Saya kasih apresiasi karena petugasnya ramah dan membantu.,positive
+W0128,Bukit Sikunir,Saya tiba bersama 5 orang dan saya mengikuti jalur pengunjung.,neutral
+W0129,Taman Rekreasi Kalianget,"Seneng sih, suasananya nyaman dan menyenangkan.",positive
+W0130,Batu Pandang Ratapan Angin,Catatan kunjungan: saya membeli tiket di loket.,neutral
+W0131,Taman Rekreasi Kalianget,Worth it! fasilitasnya terawat dengan baik.,positive
+W0132,Dieng Plateau Theater,Pada hari itu saya berjalan di area kunjungan bersama rombongan.,neutral
+W0133,Telaga Cebong,Ketika kami tiba di lokasi saya merasa kondisi jalur terasa aman dan nyaman.,positive
+W0134,Bukit Sikunir,SAAT PERJALANAN DARI KOTA SAYA MERASA PELAYANANNYA MENYENANGKAN.,positive
+W0135,Telaga Warna,KETIKA MAMPIR PAGI HARI SAYA MERASA LINGKUNGAN SEKITAR ASRI DAN MENYEGARKAN.,positive
+W0136,Agrowisata Tambi,"  Yang paling mengganggu, antreannya lama dan tidak teratur.  ",negative
+W0137,Bukit Sikunir,"Ketika kami tiba di lokasi, saya melakukan kunjungan, kemudian mengambil foto.",neutral
+W0138,Taman Rekreasi Kalianget,  saya berjalan di area kunjungan sekitar pukul 14.00.  ,neutral
+W0139,Telaga Warna,"Awalnya berharap bagus, ternyata petugasnya tidak responsif.",negative
+W0140,Agrowisata Tambi,"fasilitasnya kurang terawat, bikin kapok datang lagi.",negative
+W0141,Telaga Cebong,"saat perjalanan dari kota, sy berada di area wisata sebelum makan.!!",neutral
+W0142,Bukit Sikunir,"Saat liburan bersama keluarga, ternyata pemandangannya indah, mantap.",positive
+W0143,Dieng Plateau Theater,waktu liburan kemarin dan sy bertanya kepada petugas.!!,neutral
+W0144,Agrowisata Tambi,"Waktu rombongan kami tiba, saya berjalan di area kunjungan sebelum makan.",neutral
+W0145,Agrowisata Tambi,menurut sy pelayanannya kurang menyenangkan; kunjungan jadi tdk menyenangkan.!!,negative
+W0146,Batu Pandang Ratapan Angin,Nggak nyangka fasilitasnya kurang terawat. Sayang sekali.,negative
+W0147,Agrowisata Tambi,Pas libur sekolah saya merasa harga tiketnya sepadan dengan pengalaman.,positive
+W0148,Telaga Menjer,"Sekitar 14.00 WIB, saya memarkir kendaraan.",neutral
+W0149,Agrowisata Tambi,  Menurut saya petunjuk arah jelas dan mudah diikuti; pengalamannya berkesan.  ,positive
+W0150,Telaga Warna,  saya mengikuti jalur pengunjung sekitar pukul 08.30.  ,neutral
+W0151,Dieng Plateau Theater,"Waktu liburan kemarin, saya berada di area wisata sebelum makan.",neutral
+W0152,Agrowisata Tambi,  Worth it! petugasnya ramah dan membantu.  ,positive
+W0153,Telaga Warna,"WAKTU LIBURAN KEMARIN: AREA KUNJUNGAN KOTOR DAN BERANTAKAN, MOHON DIPERHATIKAN.",negative
+W0154,Curug Sikarim,"kondisi jalur terasa aman dan nyaman, bikin pengin balik lagi.",positive
+W0155,Telaga Menjer,"Waktu datang bareng teman, ternyata petugasnya ramah dan membantu, mantap.",positive
+W0156,Curug Sikarim,"Pada perjalanan kali ini, ternyata petugasnya ramah dan membantu, mantap.",positive
+W0157,Taman Rekreasi Kalianget,Nggak nyangka tempat istirahat nyaman. Senang sekali!,positive
+W0158,Telaga Cebong,"kecewa sih, pengalaman kunjungan mengecewakan.!!",negative
+W0159,Telaga Warna,"PADA KUNJUNGAN PERTAMA SAYA: HARGA TIKETNYA SEPADAN DENGAN PENGALAMAN, TERIMA KASIH.",positive
+W0160,Dieng Plateau Theater,Saat liburan bersama keluarga saya merasa akses masuknya mudah dilalui.,positive
+W0161,Batu Pandang Ratapan Angin,"Meskipun perjalanan agak jauh, akses masuknya mudah dilalui.",positive
+W0162,Dieng Plateau Theater,"Catatan tambahan pengunjung nomor 15, saya datang bersama rombongan.",
+W0163,Batu Pandang Ratapan Angin,"LINGKUNGAN SEKITAR ASRI DAN MENYEGARKAN, BIKIN PENGIN BALIK LAGI.",positive
+W0164,Batu Pandang Ratapan Angin,"tempat istirahat kurang nyaman, bikin kapok datang lagi.",negative
+W0165,Telaga Menjer,"Waktu jalan-jalan sendiri, ternyata pemandangannya indah, mantap.",positive
+W0166,Bukit Sikunir,"waktu singgah sebentar: area kunjungan kotor dan berantakan, mohon diperhatikan.!!",negative
+W0167,Batu Pandang Ratapan Angin,"harga tiketnya terasa terlalu mahal, bikin kapok datang lagi.",negative
+W0168,Telaga Cebong,"Seneng sih, pengaturan pengunjung tertib.",positive
+W0169,Telaga Warna,"Waktu singgah sebentar, ternyata pemandangannya indah, mantap.",positive
+W0170,Taman Rekreasi Kalianget,"Sekitar 15.30 WIB, saya membaca papan petunjuk.",neutral
+W0171,Curug Sikarim,"Kami sampai pukul 14.00, lalu saya membaca informasi wisata.",neutral
+W0172,Batu Pandang Ratapan Angin,tempat istirahat kurang nyaman. Semoga ada perbaikan.,negative
+W0173,Dieng Plateau Theater,"Kecewa sih, area kunjungan kotor dan berantakan.",negative
+W0174,Bukit Sikunir,"Kami sampai pukul 08.30, lalu saya mengamati lingkungan sekitar.",neutral
+W0175,Curug Sikarim,"Saat akhir pekan: pemandangannya indah, terima kasih.",positive
+W0176,Telaga Cebong,"Saat kunjungan kedua, ternyata pelayanannya kurang menyenangkan, sayang.",negative
+W0177,Telaga Warna,"Waktu liburan kemarin, ternyata pengalaman kunjungan memuaskan, mantap.",positive
+W0178,Bukit Sikunir,Saya tiba bersama 3 orang dan saya masuk dari pintu depan.,neutral
+W0179,Telaga Menjer,"PADA KUNJUNGAN PERTAMA SAYA, SAYA BERJALAN DI AREA KUNJUNGAN, KEMUDIAN MENGAMBIL FOTO.",neutral
+W0180,Curug Sikarim,Saat liburan bersama keluarga dan saya menggunakan layanan yang tersedia.,neutral
+W0181,Batu Pandang Ratapan Angin,Saya kasih apresiasi karena pelayanannya menyenangkan.,positive
+W0182,Batu Pandang Ratapan Angin,suasananya nyaman dan menyenangkan banget menurut sy.!!,positive
+W0183,Telaga Warna,"Saat akhir pekan: antreannya lama dan tidak teratur, mohon diperhatikan.",negative
+W0184,Curug Sikarim,"Saat berkunjung bulan lalu, pemandangannya kurang menarik. Saya kecewa.",negative
+W0185,Dieng Plateau Theater,"Kemarin sore: lingkungan sekitar kurang terjaga, mohon diperhatikan.",negative
+W0186,Agrowisata Tambi,"Yang paling saya suka, petugasnya ramah dan membantu.",positive
+W0187,Curug Sikarim,saya memarkir kendaraan; setelah itu saya pulang.,neutral
+W0188,Telaga Warna,Saat akhir pekan saya merasa petugasnya ramah dan membantu.,positive
+W0189,Bukit Sikunir,"Waktu jalan-jalan sendiri, petugasnya ramah dan membantu. Saya puas.",positive
+W0190,Agrowisata Tambi,"Ketika kami tiba di lokasi, saya menggunakan layanan yang tersedia sebelum makan.",neutral
+W0191,Taman Rekreasi Kalianget,"Kami sampai pukul 10.00, lalu saya bertanya kepada petugas.",neutral
+W0192,Telaga Warna,pemandangannya indah banget menurut saya.,positive
+W0193,Bukit Sikunir,"Pas mampir setelah makan, ternyata proses masuk praktis dan lancar, mantap.",positive
+W0194,Curug Sikarim,kondisi jalur kurang nyaman dilalui; pengalaman jadi mengecewakan.,negative
+W0195,Dieng Plateau Theater,"Walaupun bisa foto-foto, pengaturan pengunjung semrawut.",negative
+W0196,Bukit Sikunir,Saat liburan bersama keluarga saya merasa pengaturan pengunjung tertib.,positive
+W0197,Taman Rekreasi Kalianget,kondisi jalur terasa aman dan nyaman. Boleh bgt direkomendasikan.,positive
+W0198,Batu Pandang Ratapan Angin,"Yang paling aku suka, pengalaman kunjungan memuaskan.",positive
+W0199,Telaga Menjer,Kesannya baik karena akses masuknya mudah dilalui.,positive
+W0200,Agrowisata Tambi,petugasnya tidak responsif. Semoga ada perbaikan.,negative
+W0201,Curug Sikarim,Waktu singgah sebentar dan aku bertanya kepada petugas.,neutral
+W0202,Telaga Warna,Menurut saya petugasnya ramah dan membantu; pengalamannya berkesan.,positive
+W0203,Telaga Menjer,"Meskipun perjalanan agak jauh, pengaturan pengunjung tertib.",positive
+W0204,Bukit Sikunir,Kesannya buruk karena lingkungan sekitar kurang terjaga.,negative
+W0205,Dieng Plateau Theater,menurut sy petugasnya ramah dan membantu; pengalamannya berkesan.!!,positive
+W0206,Dieng Plateau Theater,"Catatan tambahan pengunjung nomor 6, saya datang bersama rombongan.",
+W0207,Taman Rekreasi Kalianget,Saya kurang puas karena pemandangannya kurang menarik.,negative
+W0208,Agrowisata Tambi,"waktu datang bareng teman, sy membaca papan petunjuk, kemudian mengambil foto.!!",neutral
+W0209,Bukit Sikunir,"Waktu jalan-jalan sendiri, saya masuk lewat antrean sebelum makan.",neutral
+W0210,Agrowisata Tambi,sy tiba bersama 6 orang dan sy memarkir kendaraan.!!,neutral
+W0211,Dieng Plateau Theater,"proses masuk ribet dan memakan waktu, bikin kapok datang lagi.",negative
+W0212,Telaga Warna,"saat berkunjung bulan lalu, area parkir sempit dan membingungkan. sy kecewa.!!",negative
+W0213,Taman Rekreasi Kalianget,"pengaturan pengunjung tertib, bikin pengin balik lagi.",positive
+W0214,Telaga Menjer,Nggak nyangka pengaturan pengunjung semrawut. Sayang sekali.,negative
+W0215,Curug Sikarim,Pas libur sekolah dan saya melihat pemandangan.,neutral
+W0216,Telaga Cebong,"Waktu rombongan kami tiba: area kunjungan bersih dan rapi, terima kasih.",positive
+W0217,Dieng Plateau Theater,Saya kurang puas karena informasinya kurang jelas.,negative
+W0218,Agrowisata Tambi,Nggak nyangka pengaturan pengunjung tertib. Senang sekali!,positive
+W0219,Curug Sikarim,"Tidak menyesal datang, area parkir tertata rapi.",positive
+W0220,Agrowisata Tambi,,negative
+W0221,Telaga Warna,Menurut aku petunjuk arah jelas dan mudah diikuti; pengalamannya berkesan.,positive
+W0222,Telaga Menjer,Waktu liburan kemarin saya merasa akses masuknya mudah dilalui.,positive
+W0223,Bukit Sikunir,"Tidak menyesal datang, suasananya nyaman dan menyenangkan.",positive
+W0224,Agrowisata Tambi,"Waktu liburan kemarin, pengaturan pengunjung tertib. Saya puas.",positive
+W0225,Agrowisata Tambi,Saya tiba bersama 6 orang dan saya memarkir kendaraan.,neutral
+W0226,Telaga Cebong,"Saat perjalanan dari kota: akses masuknya mudah dilalui, terima kasih.",positive
+W0227,Bukit Sikunir,"Pas mampir setelah makan: petunjuk arah jelas dan mudah diikuti, terima kasih.",positive
+W0228,Bukit Sikunir,"  Meskipun perjalanan agak jauh, area parkir tertata rapi.  ",positive
+W0229,Telaga Warna,Waktu datang bareng teman dan saya berhenti untuk beristirahat.,neutral
+W0230,Telaga Warna,"Saat kunjungan kedua, saya masuk dari pintu depan, kemudian mengambil foto.",neutral
+W0231,Curug Sikarim,"Kecewa sih, pelayanannya kurang menyenangkan.",negative
+W0232,Batu Pandang Ratapan Angin,"saat liburan bersama keluarga, ternyata lingkungan sekitar kurang terjaga, syng.!!",negative
+W0233,Curug Sikarim,PADA HARI ITU SAYA MEMARKIR KENDARAAN BERSAMA ROMBONGAN.,neutral
+W0234,Telaga Cebong,lingkungan sekitar asri dan menyegarkan banget menurut saya.,positive
+W0235,Batu Pandang Ratapan Angin,"Ketika kami tiba di lokasi, saya melewati akses masuk.",neutral
+W0236,Curug Sikarim,Dalam kunjungan tersebut saya melihat pemandangan.,neutral
+W0237,Telaga Menjer,"Saat akhir pekan, akses masuknya mudah dilalui. Saya puas.",positive
+W0238,Batu Pandang Ratapan Angin,Saat akhir pekan saya merasa suasananya nyaman dan menyenangkan.,positive
+W0239,Telaga Cebong,"Awalnya ragu, ternyata informasinya jelas dan membantu.",positive
+W0240,Taman Rekreasi Kalianget,Dalam kunjungan tersebut saya masuk dari pintu depan.,neutral
+W0241,Bukit Sikunir,saya melakukan kunjungan; setelah itu saya pulang.,neutral
+W0242,Telaga Warna,Waktu rombongan kami tiba saya merasa lingkungan sekitar asri dan menyegarkan.,positive
+W0243,Telaga Menjer,Pada hari itu saya melakukan kunjungan bersama rombongan.,neutral
+W0244,Bukit Sikunir,"Waktu datang bareng teman, saya masuk lewat antrean.",neutral
+W0245,Telaga Menjer,"Saat kunjungan kedua, ternyata area parkir sempit dan membingungkan, sayang.",negative
+W0246,Batu Pandang Ratapan Angin,Kesannya buruk karena area kunjungan kotor dan berantakan.,negative
+W0247,Taman Rekreasi Kalianget,"  Awalnya ragu, ternyata lingkungan sekitar asri dan menyegarkan.  ",positive
+W0248,Taman Rekreasi Kalianget,  Catatan kunjungan: saya memarkir kendaraan.  ,neutral
+W0249,Curug Sikarim,MENURUT SAYA TEMPAT ISTIRAHAT KURANG NYAMAN; KUNJUNGAN JADI TIDAK MENYENANGKAN.,negative
+W0250,Bukit Sikunir,proses masuk praktis dan lancar bgt menurut aku.,positive
+W0251,Dieng Plateau Theater,saya membeli tiket di loket selama kunjungan ke lokasi.,neutral
+W0252,Agrowisata Tambi,saya berjalan di area kunjungan sekitar pukul 07.00.,neutral
+W0253,Batu Pandang Ratapan Angin,nggak nyangka kondisi jalur kurang nyaman dilalui. syng sekali.!!,negative
+W0254,Telaga Cebong,Dalam kunjungan tersebut saya mengamati lingkungan sekitar.,neutral
+W0255,Telaga Cebong,,negative
+W0256,Telaga Warna,"AWALNYA BERHARAP BAGUS, TERNYATA HARGA TIKETNYA TERASA TERLALU MAHAL.",negative
+W0257,Telaga Warna,,positive
+W0258,Batu Pandang Ratapan Angin,Waktu jalan-jalan sendiri dan saya melakukan kunjungan.,neutral
+W0259,Taman Rekreasi Kalianget,PADA HARI ITU SAYA MASUK DARI PINTU DEPAN BERSAMA ROMBONGAN.,neutral
+W0260,Telaga Cebong,"waktu singgah sebentar, ternyata proses masuk ribet dan memakan waktu, syng.!!",negative
+W0261,Taman Rekreasi Kalianget,aku melihat pengunjung lain; setelah itu aku pulang.,neutral
+W0262,Agrowisata Tambi,saya masuk lewat antrean sebelum meninggalkan lokasi.,neutral
+W0263,Agrowisata Tambi,pengaturan pengunjung tertib; kunjungannya terasa menyenangkan.,positive
+W0264,Agrowisata Tambi,"Ketika kami tiba di lokasi, ternyata area parkir tertata rapi, mantap.",positive
+W0265,Telaga Menjer,"Saat liburan bersama keluarga, saya masuk dari pintu depan, kemudian mengambil foto.",neutral
+W0266,Telaga Warna,"Tidak sesuai ekspektasi, suasananya bikin tidak nyaman.",negative
+W0267,Dieng Plateau Theater,suasananya nyaman dan menyenangkan. Boleh banget direkomendasikan.,positive
+W0268,Curug Sikarim,"Sekitar 15.30 WIB, aku berjalan di area kunjungan.",neutral
+W0269,Agrowisata Tambi,"tdk sesuai ekspektasi, area parkir sempit dan membingungkan.!!",negative
+W0270,Batu Pandang Ratapan Angin,saya memarkir kendaraan sambil menunggu teman.,neutral
+W0271,Agrowisata Tambi,Saya kasih apresiasi karena informasinya jelas dan membantu.,positive
+W0272,Telaga Menjer,"Ketika datang siang hari: antreannya cepat dan teratur, terima kasih.",positive
+W0273,Telaga Menjer,AREA KUNJUNGAN KOTOR DAN BERANTAKAN. SEMOGA ADA PERBAIKAN.,negative
+W0274,Taman Rekreasi Kalianget,Waktu jalan-jalan sendiri saya merasa pemandangannya kurang menarik.,negative
+W0275,Curug Sikarim,,negative
+W0276,Curug Sikarim,"KETIKA MAMPIR PAGI HARI: PETUNJUK ARAH JELAS DAN MUDAH DIIKUTI, TERIMA KASIH.",positive
+W0277,Taman Rekreasi Kalianget,  Menurut saya pemandangannya kurang menarik; kunjungan jadi tidak menyenangkan.  ,negative
+W0278,Agrowisata Tambi,saya memarkir kendaraan selama kunjungan ke lokasi.,neutral
+W0279,Telaga Cebong,"  Kurang worth it, proses masuk ribet dan memakan waktu.  ",negative
+W0280,Batu Pandang Ratapan Angin,"Saat berkunjung bulan lalu, aku membaca papan petunjuk.",neutral
+W0281,Telaga Warna,"antreannya cepat dan teratur, bikin pengin balik lagi.",positive
+W0282,Dieng Plateau Theater,"Saat akhir pekan, pengalaman kunjungan memuaskan. Saya puas.",positive
+W0283,Telaga Menjer,Saya kurang puas karena petugasnya tidak responsif.,negative
+W0284,Telaga Cebong,"Pada kunjungan pertama saya, ternyata tempat istirahat kurang nyaman, sayang.",negative
+W0285,Agrowisata Tambi,"Ketika datang siang hari, ternyata tempat istirahat nyaman, mantap.",positive
+W0286,Telaga Cebong,Saya tiba bersama 6 orang dan saya membeli tiket di loket.,neutral
+W0287,Telaga Menjer,"Ketika datang siang hari, saya melihat pemandangan, kemudian mengambil foto.",neutral
+W0288,Telaga Cebong,Nggak nyangka pelayanannya menyenangkan. Senang sekali!,positive
+W0289,Taman Rekreasi Kalianget,KESANNYA BAIK KARENA HARGA TIKETNYA SEPADAN DENGAN PENGALAMAN.,positive
+W0290,Agrowisata Tambi,sy masuk lewat antrean sambil menunggu teman.!!,neutral
+W0291,Taman Rekreasi Kalianget,saya membeli tiket di loket; setelah itu saya pulang.,neutral
+W0292,Bukit Sikunir,"Waktu datang bareng teman: pengalaman kunjungan memuaskan, terima kasih.",positive
+W0293,Curug Sikarim,Ulasan tambahan 12: saya mampir sebentar sebelum pulang.,unknown
+W0294,Curug Sikarim,"Saat kunjungan kedua: lingkungan sekitar asri dan menyegarkan, terima kasih.",positive
+W0295,Telaga Menjer,Kesannya buruk karena harga tiketnya terasa terlalu mahal.,negative
+W0296,Agrowisata Tambi,nggak nyangka area parkir sempit dan membingungkan. syng sekali.!!,negative
+W0297,Taman Rekreasi Kalianget,Saat liburan bersama keluarga saya merasa suasananya bikin tidak nyaman.,negative
+W0298,Taman Rekreasi Kalianget,"Ketika mampir pagi hari, tempat istirahat nyaman. Saya puas.",positive
+W0299,Telaga Menjer,"Waktu rombongan kami tiba, ternyata pelayanannya menyenangkan, mantap.",positive
+W0300,Batu Pandang Ratapan Angin,"Waktu rombongan kami tiba, ternyata pengaturan pengunjung tertib, mantap.",positive
+W0301,Agrowisata Tambi,,neutral
+W0302,Dieng Plateau Theater,ANTREANNYA LAMA DAN TIDAK TERATUR MENURUT SAYA.,negative
+W0303,Telaga Warna,proses masuk ribet dan memakan waktu menurut sy.!!,negative
+W0304,Taman Rekreasi Kalianget,Worth it! petunjuk arah jelas dan mudah diikuti.,positive
+W0305,Taman Rekreasi Kalianget,"Awalnya berharap bagus, ternyata informasinya kurang jelas.",negative
+W0306,Telaga Warna,"Saat akhir pekan, ternyata pengalaman kunjungan mengecewakan, sayang.",negative
+W0307,Telaga Menjer,"Catatan tambahan pengunjung nomor 11, saya datang bersama rombongan.",
+W0308,Telaga Menjer,proses masuk praktis dan lancar. boleh banget direkomendasikan.!!,positive
+W0309,Dieng Plateau Theater,Ketika kami tiba di lokasi saya merasa informasinya kurang jelas.,negative
+W0310,Curug Sikarim,"Meskipun perjalanan agak jauh, tempat istirahat nyaman.",positive
+W0311,Telaga Warna,"Kecewa sih, kondisi jalur kurang nyaman dilalui.",negative
+W0312,Telaga Cebong,,neutral
+W0313,Taman Rekreasi Kalianget,"Tidak menyesal datang, petugasnya ramah dan membantu.",positive
+W0314,Dieng Plateau Theater,"Pada kunjungan pertama aku, aku bertanya kepada petugas.",neutral
+W0315,Telaga Menjer,"yang paling mengganggu, area parkir sempit dan membingungkan.!!",negative
+W0316,Telaga Menjer,"Ketika datang siang hari, ternyata petugasnya tidak responsif, sayang.",negative
+W0317,Taman Rekreasi Kalianget,"Pada perjalanan kali ini, saya berada di area wisata sebelum makan.",neutral
+W0318,Telaga Warna,"Waktu datang bareng teman, ternyata area kunjungan kotor dan berantakan, akung.",negative
+W0319,Dieng Plateau Theater,KEMARIN SORE SAYA MERASA PENGATURAN PENGUNJUNG TERTIB.,positive
+W0320,Agrowisata Tambi,aku membaca informasi wisata dan mencatat waktu kedatangan.,neutral
+W0321,Telaga Cebong,"Saat perjalanan dari kota, saya bertanya kepada petugas, kemudian mengambil foto.",neutral
+W0322,Telaga Warna,"Yang paling saya suka, antreannya cepat dan teratur.",positive
+W0323,Telaga Warna,Saya tiba bersama 6 orang dan saya berjalan di area kunjungan.,neutral
+W0324,Dieng Plateau Theater,"Ketika kami tiba di lokasi: suasananya bikin tidak nyaman, mohon diperhatikan.",negative
+W0325,Bukit Sikunir,"Kurang worth it, petugasnya tidak responsif.",negative
+W0326,Batu Pandang Ratapan Angin,"Saat liburan bersama keluarga, antreannya cepat dan teratur. Saya puas.",positive
+W0327,Telaga Menjer,Ulasan tambahan 7: saya mampir sebentar sebelum pulang.,unknown
+W0328,Curug Sikarim,Pada hari itu saya mengikuti jalur pengunjung bersama rombongan.,neutral
+W0329,Curug Sikarim,SAAT BERKUNJUNG BULAN LALU DAN SAYA MEMBACA PAPAN PETUNJUK.,neutral
+W0330,Telaga Menjer,aku melihat fasilitas yang tersedia selama kunjungan ke lokasi.,neutral
+W0331,Telaga Cebong,"Kecewa sih, area parkir sempit dan membingungkan.",negative
+W0332,Telaga Warna,Pas mampir setelah makan dan saya melihat pemandangan.,neutral
+W0333,Bukit Sikunir,"Waktu liburan kemarin, pemandangannya kurang menarik. Saya kecewa.",negative
+W0334,Bukit Sikunir,"Ketika datang siang hari, pemandangannya indah. Saya puas.",positive
+W0335,Batu Pandang Ratapan Angin,"Waktu jalan-jalan sendiri, pengalaman kunjungan memuaskan. Saya puas.",positive
+W0336,Telaga Cebong,"Waktu singgah sebentar: lingkungan sekitar asri dan menyegarkan, terima kasih.",positive
+W0337,Telaga Menjer,"Saat berkunjung bulan lalu: informasinya jelas dan membantu, terima kasih.",positive
+W0338,Curug Sikarim,antreannya lama dan tidak teratur. Semoga ada perbaikan.,negative
+W0339,Telaga Menjer,"Kurang worth it, area parkir sempit dan membingungkan.",negative
+W0340,Bukit Sikunir,"Pas libur sekolah, ternyata pengalaman kunjungan memuaskan, mantap.",positive
+W0341,Taman Rekreasi Kalianget,aku membeli tiket di loket sekitar pukul 07.00.,neutral
+W0342,Bukit Sikunir,"pemandangannya indah, bikin pengin balik lagi.!!",positive
+W0343,Curug Sikarim,Ketika kami tiba di lokasi dan saya membaca informasi wisata.,neutral
+W0344,Curug Sikarim,SAAT BERKUNJUNG BULAN LALU DAN SAYA MEMBACA PAPAN PETUNJUK.,neutral
+W0345,Curug Sikarim,,neutral
+W0346,Telaga Menjer,Ulasan tambahan 6: saya mampir sebentar sebelum pulang.,unknown
+W0347,Curug Sikarim,"Awalnya ragu, ternyata petunjuk arah jelas dan mudah diikuti.",positive
+W0348,Batu Pandang Ratapan Angin,"Waktu jalan-jalan sendiri, tempat istirahat nyaman. Saya puas.",positive
+W0349,Telaga Warna,Menurut saya harga tiketnya sepadan dengan pengalaman; pengalamannya berkesan.,positive
+W0350,Curug Sikarim,Pada perjalanan kali ini aku merasa suasananya nyaman dan menyenangkan.,positive
+W0351,Dieng Plateau Theater,"ketika kami tiba di lokasi, suasananya bikin tdk nyaman. sy kecewa.!!",negative
+W0352,Batu Pandang Ratapan Angin,"Saat liburan bersama keluarga, saya melakukan kunjungan sebelum makan.",neutral
+W0353,Bukit Sikunir,"Tidak sesuai ekspektasi, area parkir sempit dan membingungkan.",negative
+W0354,Curug Sikarim,Saya kasih apresiasi karena tempat istirahat nyaman.,positive
+W0355,Dieng Plateau Theater,WORTH IT! AREA KUNJUNGAN BERSIH DAN RAPI.,positive
+W0356,Dieng Plateau Theater,  petunjuk arah jelas dan mudah diikuti; kunjungannya terasa menyenangkan.  ,positive
+W0357,Telaga Cebong,petunjuk arah jelas dan mudah diikuti banget menurut saya.,positive
+W0358,Telaga Menjer,Saat berkunjung bulan lalu saya merasa kondisi jalur terasa aman dan nyaman.,positive
+W0359,Telaga Warna,"Meskipun perjalanan agak jauh, pengalaman kunjungan memuaskan.",positive
+W0360,Dieng Plateau Theater,saya membaca papan petunjuk selama kunjungan ke lokasi.,neutral
+W0361,Agrowisata Tambi,saya bertanya kepada petugas dan mencatat waktu kedatangan.,neutral
+W0362,Bukit Sikunir,Saya kurang puas karena area parkir sempit dan membingungkan.,negative
+W0363,Telaga Warna,PENGALAMAN KUNJUNGAN MEMUASKAN. BOLEH BANGET DIREKOMENDASIKAN.,positive
+W0364,Dieng Plateau Theater,Pada kunjungan pertama saya saya merasa harga tiketnya terasa terlalu mahal.,negative
+W0365,Curug Sikarim,saya masuk lewat antrean sekitar pukul 10.00.,neutral
+W0366,Telaga Menjer,Dalam kunjungan tersebut saya membaca papan petunjuk.,neutral
+W0367,Curug Sikarim,"Saat perjalanan dari kota, saya berhenti untuk beristirahat sebelum makan.",neutral
+W0368,Telaga Cebong,"Seneng sih, petunjuk arah jelas dan mudah diikuti.",positive
+W0369,Agrowisata Tambi,"KETIKA DATANG SIANG HARI, TERNYATA HARGA TIKETNYA TERASA TERLALU MAHAL, SAYANG.",negative
+W0370,Curug Sikarim,Saat kunjungan kedua saya merasa proses masuk praktis dan lancar.,positive
+W0371,Telaga Menjer,"Saat liburan bersama keluarga, area parkir tertata rapi. Saya puas.",positive
+W0372,Agrowisata Tambi,dalam kunjungan tersebut sy memarkir kendaraan.!!,neutral
+W0373,Bukit Sikunir,"Yang paling mengganggu, pelayanannya kurang menyenangkan.",negative
+W0374,Taman Rekreasi Kalianget,"Sekitar 08.30 WIB, saya melihat fasilitas yang tersedia.",neutral
+W0375,Telaga Cebong,Catatan kunjungan: saya melewati akses masuk.,neutral
+W0376,Agrowisata Tambi,Ulasan tambahan 11: saya mampir sebentar sebelum pulang.,unknown
+W0377,Telaga Warna,"yang paling sy suka, area parkir tertata rapi.!!",positive
+W0378,Telaga Cebong,Pas mampir setelah makan saya merasa antreannya cepat dan teratur.,positive
+W0379,Dieng Plateau Theater,saya masuk dari pintu depan sebelum meninggalkan lokasi.,neutral
+W0380,Dieng Plateau Theater,Waktu rombongan kami tiba dan saya melihat pemandangan.,neutral
+W0381,Agrowisata Tambi,Ketika datang siang hari dan saya melakukan kunjungan.,neutral
+W0382,Dieng Plateau Theater,,negative
+W0383,Taman Rekreasi Kalianget,"Waktu singgah sebentar, informasinya jelas dan membantu. Saya puas.",positive
+W0384,Curug Sikarim,"Tidak sesuai ekspektasi, lingkungan sekitar kurang terjaga.",negative
+W0385,Telaga Warna,Ulasan tambahan 14: saya mampir sebentar sebelum pulang.,unknown
+W0386,Curug Sikarim,"Ketika mampir pagi hari, saya membaca papan petunjuk, kemudian mengambil foto.",neutral
+W0387,Curug Sikarim,"Walaupun bisa foto-foto, antreannya lama dan tidak teratur.",negative
+W0388,Taman Rekreasi Kalianget,"Yang paling saya suka, area parkir tertata rapi.",positive
+W0389,Curug Sikarim,"Ketika mampir pagi hari, aku melihat pemandangan.",neutral
+W0390,Telaga Warna,"Awalnya berharap bagus, ternyata kondisi jalur kurang nyaman dilalui.",negative
+W0391,Bukit Sikunir,Catatan kunjungan: saya menggunakan layanan yang tersedia.,neutral
+W0392,Taman Rekreasi Kalianget,"meskipun perjalanan agak jauh, petugasnya ramah dan membantu.!!",positive
+W0393,Telaga Warna,"kami sampai pukul 07.00, lalu sy membaca informasi wisata.!!",neutral
+W0394,Curug Sikarim,"lingkungan sekitar kurang terjaga, bikin kapok datang lagi.",negative
+W0395,Telaga Warna,"Yang paling saya suka, lingkungan sekitar asri dan menyegarkan.",positive
+W0396,Telaga Warna,pengalaman kunjungan mengecewakan. Semoga ada perbaikan.,negative
+W0397,Batu Pandang Ratapan Angin,Ketika kami tiba di lokasi dan saya melakukan kunjungan.,neutral
+W0398,Telaga Warna,antreannya cepat dan teratur; kunjungannya terasa menyenangkan.,positive
+W0399,Batu Pandang Ratapan Angin,Saat liburan bersama keluarga saya merasa harga tiketnya sepadan dengan pengalaman.,positive
+W0400,Telaga Warna,antreannya cepat dan teratur banget menurut saya.,positive
+W0401,Telaga Cebong,"Sekitar 10.00 WIB, saya membeli tiket di loket.",neutral
+W0402,Agrowisata Tambi,lingkungan sekitar kurang terjaga; pengalaman jadi mengecewakan.,negative
+W0403,Telaga Menjer,Menurut aku pemandangannya kurang menarik; kunjungan jadi ga menyenangkan.,negative
+W0404,Batu Pandang Ratapan Angin,"  Saat kunjungan kedua, ternyata antreannya lama dan tidak teratur, sayang.  ",negative
+W0405,Telaga Cebong,nggak nyangka suasananya bikin tdk nyaman. syng sekali.!!,negative
+W0406,Agrowisata Tambi,"Waktu singgah sebentar: area kunjungan bersih dan rapi, terima kasih.",positive
+W0407,Telaga Warna,sy memarkir kendaraan setelah tiba di kawasan wisata.!!,neutral
+W0408,Telaga Cebong,"Waktu rombongan kami tiba: saya melakukan kunjungan, lalu melanjutkan perjalanan.",neutral
+W0409,Agrowisata Tambi,pengaturan pengunjung tertib; kunjungannya terasa menyenangkan.,positive
+W0410,Telaga Menjer,Menurut saya pelayanannya menyenangkan; pengalamannya berkesan.,positive
+W0411,Bukit Sikunir,"saat liburan bersama keluarga, ternyata pemandangannya kurang menarik, syng.!!",negative
+W0412,Telaga Menjer,"Ketika kami tiba di lokasi, petugasnya ramah dan membantu. Saya puas.",positive
+W0413,Telaga Cebong,"Yang paling saya suka, pemandangannya indah.",positive
+W0414,Telaga Cebong,saya membaca informasi wisata sambil menunggu teman.,neutral
+W0415,Agrowisata Tambi,sy melakukan kunjungan setelah tiba di kawasan wisata.!!,neutral
+W0416,Dieng Plateau Theater,"Saat liburan bersama keluarga: area parkir sempit dan membingungkan, mohon diperhatikan.",negative
+W0417,Batu Pandang Ratapan Angin,Pada perjalanan kali ini dan saya membaca informasi wisata.,neutral
+W0418,Bukit Sikunir,"Pada perjalanan kali ini, ternyata area parkir tertata rapi, mantap.",positive
+W0419,Curug Sikarim,"Waktu datang bareng teman, ternyata proses masuk praktis dan lancar, mantap.",positive
+W0420,Batu Pandang Ratapan Angin,"Saat liburan bersama keluarga, lingkungan sekitar asri dan menyegarkan. Saya puas.",positive
+W0421,Telaga Cebong,"Tidak menyesal datang, tempat istirahat nyaman.",positive
+W0422,Batu Pandang Ratapan Angin,"Awalnya ragu, ternyata pengalaman kunjungan memuaskan.",positive
+W0423,Bukit Sikunir,suasananya bikin ga nyaman; pengalaman jadi mengecewakan.,negative
+W0424,Batu Pandang Ratapan Angin,"Kecewa sih, informasinya kurang jelas.",negative
+W0425,Telaga Menjer,saya membaca informasi wisata selama kunjungan ke lokasi.,neutral
+W0426,Telaga Menjer,"Kecewa sih, fasilitasnya kurang terawat.",negative
+W0427,Telaga Warna,"Kecewa sih, suasananya bikin tidak nyaman.",negative
+W0428,Batu Pandang Ratapan Angin,  Pada hari itu saya membeli tiket di loket bersama rombongan.  ,neutral
+W0429,Telaga Warna,"Tidak sesuai ekspektasi, petunjuk arah membingungkan.",negative
+W0430,Bukit Sikunir,"TIDAK MENYESAL DATANG, AKSES MASUKNYA MUDAH DILALUI.",positive
+W0431,Telaga Warna,saya bertanya kepada petugas sebelum meninggalkan lokasi.,neutral
+W0432,Telaga Cebong,"Pada kunjungan pertama saya, pengaturan pengunjung tertib. Saya puas.",positive
+W0433,Dieng Plateau Theater,"ketika kami tiba di lokasi, fasilitasnya terawat dengan baik. sy puas.!!",positive
+W0434,Telaga Warna,"Saat berkunjung bulan lalu, ternyata area parkir tertata rapi, mantap.",positive
+W0435,Telaga Cebong,Kesannya buruk karena akses masuknya sulit dilalui.,negative
+W0436,Bukit Sikunir,"Pas libur sekolah: petunjuk arah jelas dan mudah diikuti, terima kasih.",positive
+W0437,Telaga Cebong,"Waktu rombongan kami tiba: saya melakukan kunjungan, lalu melanjutkan perjalanan.",neutral
+W0438,Dieng Plateau Theater,"YANG PALING SAYA SUKA, FASILITASNYA TERAWAT DENGAN BAIK.",positive
+W0439,Telaga Menjer,akses masuknya mudah dilalui banget menurut saya.,positive
+W0440,Dieng Plateau Theater,akses masuknya sulit dilalui menurut saya.,negative
+W0441,Taman Rekreasi Kalianget,saya berjalan di area kunjungan dan mencatat waktu kedatangan.,neutral
+W0442,Bukit Sikunir,saya mengikuti jalur pengunjung dan mencatat waktu kedatangan.,neutral
+W0443,Agrowisata Tambi,,neutral
+W0444,Curug Sikarim,"  Ketika kami tiba di lokasi, proses masuk praktis dan lancar. Saya puas.  ",positive
+W0445,Taman Rekreasi Kalianget,"Saat liburan bersama keluarga: pelayanannya menyenangkan, terima kasih.",positive
+W0446,Taman Rekreasi Kalianget,"Pas mampir setelah makan, ternyata lingkungan sekitar asri dan menyegarkan, mantap.",positive
+W0447,Dieng Plateau Theater,Waktu rombongan kami tiba saya merasa fasilitasnya kurang terawat.,negative
+W0448,Agrowisata Tambi,sy tiba bersama 3 orang dan sy melihat fasilitas yang tersedia.!!,neutral
+W0449,Taman Rekreasi Kalianget,"Saat akhir pekan, ternyata tempat istirahat kurang nyaman, sayang.",negative
+W0450,Telaga Menjer,"Sekitar 12.15 WIB, saya melihat pemandangan.",neutral
+W0451,Curug Sikarim,Nggak nyangka kondisi jalur terasa aman dan nyaman. Senang sekali!,positive
+W0452,Telaga Warna,"Yang paling saya suka, area kunjungan bersih dan rapi.",positive
+W0453,Dieng Plateau Theater,"Waktu liburan kemarin: saya melihat fasilitas yang tersedia, lalu melanjutkan perjalanan.",neutral
+W0454,Telaga Menjer,Pada perjalanan kali ini aku merasa proses masuk ribet dan memakan waktu.,negative
+W0455,Taman Rekreasi Kalianget,"Yang paling mengganggu, petunjuk arah membingungkan.",negative
+W0456,Agrowisata Tambi,"Waktu datang bareng teman: fasilitasnya terawat dengan baik, terima kasih.",positive
+W0457,Dieng Plateau Theater,Kesannya buruk karena pemandangannya kurang menarik.,negative
+W0458,Agrowisata Tambi,Pada kunjungan pertama saya dan saya melihat pengunjung lain.,neutral
+W0459,Agrowisata Tambi,Menurut saya pemandangannya indah; pengalamannya berkesan.,positive
+W0460,Batu Pandang Ratapan Angin,"Pas mampir setelah makan, saya melihat pemandangan, kemudian mengambil foto.",neutral
+W0461,Dieng Plateau Theater,Saya kurang puas karena pengalaman kunjungan mengecewakan.,negative
+W0462,Batu Pandang Ratapan Angin,"Ketika kami tiba di lokasi: saya masuk dari pintu depan, lalu melanjutkan perjalanan.",neutral
+W0463,Telaga Cebong,"Pas libur sekolah, saya bertanya kepada petugas sebelum makan.",neutral
+W0464,Taman Rekreasi Kalianget,"Waktu rombongan kami tiba, ternyata area kunjungan bersih dan rapi, mantap.",positive
+W0465,Batu Pandang Ratapan Angin,"Pas mampir setelah makan, ternyata antreannya cepat dan teratur, mantap.",positive
+W0466,Telaga Cebong,"Ketika datang siang hari, ternyata petunjuk arah jelas dan mudah diikuti, mantap.",positive
+W0467,Telaga Cebong,"Kemarin sore: kondisi jalur kurang nyaman dilalui, mohon diperhatikan.",negative
+W0468,Agrowisata Tambi,"Kami sampai pukul 10.00, lalu saya mengikuti jalur pengunjung.",neutral
+W0469,Taman Rekreasi Kalianget,SAYA MEMBACA INFORMASI WISATA; SETELAH ITU SAYA PULANG.,neutral
+W0470,Taman Rekreasi Kalianget,Kesannya baik karena kondisi jalur terasa aman dan nyaman.,positive
+W0471,Agrowisata Tambi,"Pada kunjungan pertama saya, pelayanannya kurang menyenangkan. Saya kecewa.",negative
+W0472,Telaga Warna,"Pada perjalanan kali ini: proses masuk ribet dan memakan waktu, mohon diperhatikan.",negative
+W0473,Telaga Cebong,Saya kasih apresiasi karena petunjuk arah jelas dan mudah diikuti.,positive
+W0474,Agrowisata Tambi,saya menggunakan layanan yang tersedia sambil menunggu teman.,neutral
+W0475,Taman Rekreasi Kalianget,aku bertanya kepada petugas selama kunjungan ke lokasi.,neutral
+W0476,Batu Pandang Ratapan Angin,Nggak nyangka suasananya bikin tidak nyaman. Sayang sekali.,negative
+W0477,Dieng Plateau Theater,"SENENG SIH, PEMANDANGANNYA INDAH.",positive
+W0478,Telaga Warna,"Yang paling saya suka, proses masuk praktis dan lancar.",positive
+W0479,Dieng Plateau Theater,"Pas libur sekolah, saya masuk lewat antrean.",neutral
+W0480,Dieng Plateau Theater,Nggak nyangka pelayanannya kurang menyenangkan. Sayang sekali.,negative
+W0481,Telaga Warna,Ketika kami tiba di lokasi saya merasa fasilitasnya kurang terawat.,negative
+W0482,Curug Sikarim,"Pada perjalanan kali ini, ternyata suasananya nyaman dan menyenangkan, mantap.",positive
+W0483,Agrowisata Tambi,saya melihat pemandangan sebelum meninggalkan lokasi.,neutral
+W0484,Telaga Cebong,"Saat akhir pekan, akses masuknya sulit dilalui. Saya kecewa.",negative
+W0485,Bukit Sikunir,Pas mampir setelah makan saya merasa harga tiketnya terasa terlalu mahal.,negative
+W0486,Telaga Menjer,Menurut saya fasilitasnya kurang terawat; kunjungan jadi tidak menyenangkan.,negative
+W0487,Telaga Menjer,"KAMI SAMPAI PUKUL 07.00, LALU SAYA MEMBELI TIKET DI LOKET.",neutral
+W0488,Agrowisata Tambi,"Kami sampai pukul 15.30, lalu saya melihat pemandangan.",neutral
+W0489,Telaga Cebong,Pada perjalanan kali ini saya merasa lingkungan sekitar asri dan menyegarkan.,positive
+W0490,Curug Sikarim,Menurut saya kondisi jalur terasa aman dan nyaman; pengalamannya berkesan.,positive
+W0491,Telaga Menjer,"Saat akhir pekan, petunjuk arah jelas dan mudah diikuti. Saya puas.",positive
+W0492,Dieng Plateau Theater,saya berada di area wisata dan mencatat waktu kedatangan.,neutral
+W0493,Batu Pandang Ratapan Angin,Dalam kunjungan tersebut saya menggunakan layanan yang tersedia.,neutral
+W0494,Taman Rekreasi Kalianget,"Kemarin sore, ternyata pemandangannya indah, mantap.",positive
+W0495,Batu Pandang Ratapan Angin,saya melewati akses masuk sambil menunggu teman.,neutral
+W0496,Telaga Cebong,"Waktu datang bareng teman: saya membaca papan petunjuk, lalu melanjutkan perjalanan.",neutral
+W0497,Telaga Cebong,sy melakukan kunjungan selama kunjungan ke lokasi.!!,neutral
+W0498,Batu Pandang Ratapan Angin,"Waktu liburan kemarin, fasilitasnya terawat dengan baik. Saya puas.",positive
+W0499,Taman Rekreasi Kalianget,Menurut saya suasananya bikin tidak nyaman; kunjungan jadi tidak menyenangkan.,negative
+W0500,Telaga Cebong,"Tidak menyesal datang, antreannya cepat dan teratur.",positive
+W0501,Taman Rekreasi Kalianget,akses masuknya sulit dilalui. Semoga ada perbaikan.,negative
+W0502,Dieng Plateau Theater,"Kurang worth it, area kunjungan kotor dan berantakan.",negative
+W0503,Telaga Warna,saya melewati akses masuk sebelum meninggalkan lokasi.,neutral
+W0504,Agrowisata Tambi,"Saat akhir pekan, saya masuk lewat antrean sebelum makan.",neutral
+W0505,Telaga Warna,Nggak nyangka pemandangannya indah. Senang sekali!,positive
+W0506,Batu Pandang Ratapan Angin,Kesannya buruk karena fasilitasnya kurang terawat.,negative
+W0507,Telaga Cebong,saya masuk lewat antrean; setelah itu saya pulang.,neutral
+W0508,Telaga Menjer,"Yang paling aku suka, tempat istirahat nyaman.",positive
+W0509,Batu Pandang Ratapan Angin,"Saat akhir pekan, saya bertanya kepada petugas.",neutral
+W0510,Telaga Warna,Waktu rombongan kami tiba saya merasa lingkungan sekitar asri dan menyegarkan.,positive
+W0511,Dieng Plateau Theater,Saat berkunjung bulan lalu dan aku mengikuti jalur pengunjung.,neutral
+W0512,Telaga Cebong,"Pada perjalanan kali ini, ternyata proses masuk praktis dan lancar, mantap.",positive
+W0513,Curug Sikarim,harga tiketnya terasa terlalu mahal menurut aku.,negative
+W0514,Batu Pandang Ratapan Angin,Saya tiba bersama 4 orang dan saya melihat pengunjung lain.,neutral
+W0515,Agrowisata Tambi,"Ketika mampir pagi hari: antreannya lama dan tidak teratur, mohon diperhatikan.",negative
+W0516,Telaga Warna,Kesannya baik karena suasananya nyaman dan menyenangkan.,positive
+W0517,Telaga Warna,"Yang paling saya suka, pelayanannya menyenangkan.",positive
+W0518,Telaga Cebong,"Ketika mampir pagi hari: kondisi jalur kurang nyaman dilalui, mohon diperhatikan.",negative
+W0519,Telaga Cebong,"kondisi jalur kurang nyaman dilalui, bikin kapok datang lagi.",negative
+W0520,Telaga Warna,,positive
+W0521,Bukit Sikunir,"Waktu jalan-jalan sendiri, ternyata petugasnya tidak responsif, sayang.",negative
+W0522,Agrowisata Tambi,Waktu datang bareng teman saya merasa harga tiketnya sepadan dengan pengalaman.,positive
+W0523,Dieng Plateau Theater,Kemarin sore saya merasa pelayanannya menyenangkan.,positive
+W0524,Taman Rekreasi Kalianget,"Kami sampai pukul 15.30, lalu saya mengikuti jalur pengunjung.",neutral
+W0525,Telaga Menjer,"Yang paling mengganggu, kondisi jalur kurang nyaman dilalui.",negative
+W0526,Curug Sikarim,"Saat kunjungan kedua, pemandangannya indah. Saya puas.",positive
+W0527,Agrowisata Tambi,Waktu jalan-jalan sendiri saya merasa petugasnya ramah dan membantu.,positive
+W0528,Telaga Cebong,"Saat berkunjung bulan lalu, ternyata pengaturan pengunjung tertib, mantap.",positive
+W0529,Telaga Warna,"Saat perjalanan dari kota, ternyata petugasnya ramah dan membantu, mantap.",positive
+W0530,Batu Pandang Ratapan Angin,pengalaman kunjungan memuaskan; kunjungannya terasa menyenangkan.,positive
+W0531,Agrowisata Tambi,Pada hari itu saya menggunakan layanan yang tersedia bersama rombongan.,neutral
+W0532,Agrowisata Tambi,Saat berkunjung bulan lalu dan aku membeli tiket di loket.,neutral
+W0533,Bukit Sikunir,"PADA KUNJUNGAN PERTAMA SAYA, TERNYATA AREA KUNJUNGAN BERSIH DAN RAPI, MANTAP.",positive
+W0534,Curug Sikarim,"Kecewa sih, antreannya lama dan tidak teratur.",negative
+W0535,Agrowisata Tambi,"Pas libur sekolah, ternyata area parkir sempit dan membingungkan, sayang.",negative
+W0536,Dieng Plateau Theater,"Tidak menyesal datang, proses masuk praktis dan lancar.",positive
+W0537,Telaga Cebong,"Waktu jalan-jalan sendiri: aku berhenti untuk beristirahat, lalu melanjutkan perjalanan.",neutral
+W0538,Agrowisata Tambi,,negative
+W0539,Bukit Sikunir,"informasinya jelas dan membantu, bikin pengin balik lagi.",positive
+W0540,Curug Sikarim,"Catatan tambahan pengunjung nomor 7, saya datang bersama rombongan.",
+W0541,Taman Rekreasi Kalianget,,positive
+W0542,Telaga Menjer,akses masuknya mudah dilalui. Boleh banget direkomendasikan.,positive
+W0543,Telaga Warna,saya membaca papan petunjuk setelah tiba di kawasan wisata.,neutral
+W0544,Telaga Menjer,"Catatan tambahan pengunjung nomor 1, saya datang bersama rombongan.",
+W0545,Dieng Plateau Theater,"Saat berkunjung bulan lalu: tempat istirahat nyaman, terima kasih.",positive
+W0546,Dieng Plateau Theater,"Tidak sesuai ekspektasi, harga tiketnya terasa terlalu mahal.",negative
+W0547,Dieng Plateau Theater,"Tidak menyesal datang, pengalaman kunjungan memuaskan.",positive
+W0548,Telaga Warna,tempat istirahat nyaman banget menurut saya.,positive
+W0549,Agrowisata Tambi,"Saat kunjungan kedua, pengalaman kunjungan memuaskan. Saya puas.",positive
+W0550,Dieng Plateau Theater,pelayanannya menyenangkan banget menurut saya.,positive
+W0551,Agrowisata Tambi,Catatan kunjungan: aku melewati akses masuk.,neutral
+W0552,Bukit Sikunir,"Kemarin sore: antreannya cepat dan teratur, terima kasih.",positive
+W0553,Telaga Warna,saya mengamati lingkungan sekitar sekitar pukul 07.00.,neutral
+W0554,Telaga Cebong,"Saat liburan bersama keluarga, ternyata pengaturan pengunjung semrawut, sayang.",negative
+W0555,Curug Sikarim,Ketika mampir pagi hari saya merasa pengalaman kunjungan mengecewakan.,negative
+W0556,Dieng Plateau Theater,"area kunjungan kotor dan berantakan, bikin kapok datang lagi.",negative
+W0557,Bukit Sikunir,"Saat liburan bersama keluarga, ternyata antreannya lama dan tidak teratur, sayang.",negative
+W0558,Batu Pandang Ratapan Angin,Pas mampir setelah makan saya merasa petunjuk arah membingungkan.,negative
+W0559,Telaga Menjer,"Yang paling saya suka, tempat istirahat nyaman.",positive
+W0560,Agrowisata Tambi,KETIKA MAMPIR PAGI HARI DAN SAYA MELIHAT FASILITAS YANG TERSEDIA.,neutral
+W0561,Batu Pandang Ratapan Angin,  Catatan kunjungan: saya melakukan kunjungan.  ,neutral
+W0562,Agrowisata Tambi,"pelayanannya kurang menyenangkan, bikin kapok datang lagi.",negative
+W0563,Telaga Warna,"  Saat kunjungan kedua, ternyata pelayanannya menyenangkan, mantap.  ",positive
+W0564,Telaga Warna,Ketika mampir pagi hari saya merasa antreannya cepat dan teratur.,positive
+W0565,Telaga Menjer,"area kunjungan bersih dan rapi, bikin pengin balik lagi.",positive
+W0566,Taman Rekreasi Kalianget,"Saat akhir pekan: saya membeli tiket di loket, lalu melanjutkan perjalanan.",neutral
+W0567,Telaga Menjer,Nggak nyangka petugasnya ramah dan membantu. Senang sekali!,positive
+W0568,Telaga Cebong,pelayanannya kurang menyenangkan menurut aku.,negative
+W0569,Dieng Plateau Theater,"Ketika kami tiba di lokasi: akses masuknya sulit dilalui, mohon diperhatikan.",negative
+W0570,Dieng Plateau Theater,"Tidak sesuai ekspektasi, petugasnya ga responsif.",negative
+W0571,Dieng Plateau Theater,Worth it! informasinya jelas dan membantu.,positive
+W0572,Agrowisata Tambi,Nggak nyangka area parkir tertata rapi. Senang sekali!,positive
+W0573,Taman Rekreasi Kalianget,"Saat perjalanan dari kota: pengalaman kunjungan memuaskan, terima kasih.",positive
+W0574,Curug Sikarim,"Walaupun bisa foto-foto, pelayanannya kurang menyenangkan.",negative
+W0575,Telaga Warna,Nggak nyangka petugasnya tidak responsif. Sayang sekali.,negative
+W0576,Agrowisata Tambi,dalam kunjungan tersebut sy menggunakan layanan yang tersedia.!!,neutral
+W0577,Dieng Plateau Theater,harga tiketnya terasa terlalu mahal menurut saya.,negative
+W0578,Curug Sikarim,"Pas mampir setelah makan, pengaturan pengunjung semrawut. Saya kecewa.",negative
+W0579,Taman Rekreasi Kalianget,Pada kunjungan pertama saya saya merasa area kunjungan kotor dan berantakan.,negative
+W0580,Telaga Menjer,"Ketika datang siang hari, ternyata informasinya kurang jelas, sayang.",negative
+W0581,Bukit Sikunir,"Ketika datang siang hari: fasilitasnya terawat dengan baik, terima kasih.",positive
+W0582,Telaga Menjer,Pada kunjungan pertama saya saya merasa pelayanannya menyenangkan.,positive
+W0583,Curug Sikarim,"Pada kunjungan pertama saya, pemandangannya kurang menarik. Saya kecewa.",negative
+W0584,Taman Rekreasi Kalianget,"Kami sampai pukul 10.00, lalu saya melewati akses masuk.",neutral
+W0585,Telaga Warna,"  Ketika mampir pagi hari, ternyata harga tiketnya sepadan dengan pengalaman, mantap.  ",positive
+W0586,Telaga Warna,saya membaca papan petunjuk sekitar pukul 15.30.,neutral
+W0587,Batu Pandang Ratapan Angin,  saya mengamati lingkungan sekitar setelah tiba di kawasan wisata.  ,neutral
+W0588,Dieng Plateau Theater,Menurut saya tempat istirahat nyaman; pengalamannya berkesan.,positive
+W0589,Agrowisata Tambi,"Walaupun bisa foto-foto, harga tiketnya terasa terlalu mahal.",negative
+W0590,Telaga Cebong,"Waktu liburan kemarin, suasananya bikin tidak nyaman. Saya kecewa.",negative
+W0591,Dieng Plateau Theater,"  Kemarin sore, informasinya kurang jelas. Saya kecewa.  ",negative
+W0592,Telaga Cebong,"Saat akhir pekan, ternyata antreannya cepat dan teratur, mantap.",positive
+W0593,Dieng Plateau Theater,"Saat kunjungan kedua, ternyata pengalaman kunjungan mengecewakan, akung.",negative
+W0594,Telaga Warna,"Awalnya berharap bagus, ternyata suasananya bikin tidak nyaman.",negative
+W0595,Telaga Warna,Menurut saya pengaturan pengunjung tertib; pengalamannya berkesan.,positive
+W0596,Batu Pandang Ratapan Angin,"Saat berkunjung bulan lalu, ternyata lingkungan sekitar kurang terjaga, sayang.",negative
+W0597,Taman Rekreasi Kalianget,Waktu datang bareng teman dan aku membeli tiket di loket.,neutral
+W0598,Dieng Plateau Theater,"Pas libur sekolah: akses masuknya sulit dilalui, mohon diperhatikan.",negative
+W0599,Dieng Plateau Theater,SAAT KUNJUNGAN KEDUA SAYA MERASA PETUNJUK ARAH MEMBINGUNGKAN.,negative
+W0600,Taman Rekreasi Kalianget,"Awalnya ragu, ternyata area kunjungan bersih dan rapi.",positive
+W0601,Curug Sikarim,"Kemarin sore, kondisi jalur terasa aman dan nyaman. Saya puas.",positive
+W0602,Taman Rekreasi Kalianget,"Pada perjalanan kali ini, pelayanannya menyenangkan. Saya puas.",positive
+W0603,Dieng Plateau Theater,"Kemarin sore: lingkungan sekitar kurang terjaga, mohon diperhatikan.",negative
+W0604,Telaga Menjer,"  Ketika kami tiba di lokasi, pemandangannya indah. Saya puas.  ",positive
+W0605,Curug Sikarim,Nggak nyangka proses masuk ribet dan memakan waktu. Sayang sekali.,negative
+W0606,Telaga Warna,harga tiketnya sepadan dengan pengalaman banget menurut saya.,positive
+W0607,Taman Rekreasi Kalianget,"Ketika mampir pagi hari, kondisi jalur kurang nyaman dilalui. Saya kecewa.",negative
+W0608,Telaga Menjer,"Ketika kami tiba di lokasi, lingkungan sekitar asri dan menyegarkan. Saya puas.",positive
+W0609,Dieng Plateau Theater,suasananya nyaman dan menyenangkan. Boleh banget direkomendasikan.,positive
+W0610,Agrowisata Tambi,"Seneng sih, petugasnya ramah dan membantu.",positive
+W0611,Agrowisata Tambi,"Saat kunjungan kedua, pengalaman kunjungan memuaskan. Saya puas.",positive
+W0612,Bukit Sikunir,"Awalnya berharap bagus, ternyata pengalaman kunjungan mengecewakan.",negative
+W0613,Telaga Warna,"Pas libur sekolah, ternyata pemandangannya indah, mantap.",positive
+W0614,Telaga Warna,area kunjungan bersih dan rapi; kunjungannya terasa menyenangkan.,positive
+W0615,Telaga Warna,"Pada perjalanan kali ini, area kunjungan bersih dan rapi. Saya puas.",positive
+W0616,Agrowisata Tambi,KEMARIN SORE DAN SAYA MELIHAT PEMANDANGAN.,neutral
+W0617,Telaga Cebong,"Saat berkunjung bulan lalu: kondisi jalur terasa aman dan nyaman, terima kasih.",positive
+W0618,Telaga Warna,informasinya jelas dan membantu banget menurut saya.,positive
+W0619,Telaga Cebong,"Ketika kami tiba di lokasi, harga tiketnya terasa terlalu mahal. Saya kecewa.",negative
+W0620,Dieng Plateau Theater,"Waktu jalan-jalan sendiri, fasilitasnya terawat dengan baik. Saya puas.",positive
+W0621,Bukit Sikunir,Catatan kunjungan: saya bertanya kepada petugas.,neutral
+W0622,Batu Pandang Ratapan Angin,"Kemarin sore, saya masuk dari pintu depan sebelum makan.",neutral
+W0623,Agrowisata Tambi,"Ketika mampir pagi hari: area parkir sempit dan membingungkan, mohon diperhatikan.",negative
+W0624,Telaga Menjer,SAAT PERJALANAN DARI KOTA SAYA MERASA PEMANDANGANNYA INDAH.,positive
+W0625,Taman Rekreasi Kalianget,Saya tiba bersama 8 orang dan saya melihat pengunjung lain.,neutral
+W0626,Taman Rekreasi Kalianget,Worth it! proses masuk praktis dan lancar.,positive
+W0627,Curug Sikarim,"Awalnya ragu, ternyata pengaturan pengunjung tertib.",positive
+W0628,Dieng Plateau Theater,"Saat liburan bersama keluarga: petugasnya ramah dan membantu, terima kasih.",positive
+W0629,Telaga Cebong,"Ketika datang siang hari, saya melihat fasilitas yang tersedia.",neutral
+W0630,Bukit Sikunir,"Catatan tambahan pengunjung nomor 14, saya datang bersama rombongan.",
+W0631,Bukit Sikunir,"Yang paling mengganggu, akses masuknya sulit dilalui.",negative
+W0632,Dieng Plateau Theater,"Kemarin sore: saya melakukan kunjungan, lalu melanjutkan perjalanan.",neutral
+W0633,Batu Pandang Ratapan Angin,Pada hari itu saya melewati akses masuk bersama rombongan.,neutral
+W0634,Dieng Plateau Theater,"Saat berkunjung bulan lalu, saya melihat fasilitas yang tersedia, kemudian mengambil foto.",neutral
+W0635,Taman Rekreasi Kalianget,Kesannya baik karena fasilitasnya terawat dengan baik.,positive
+W0636,Curug Sikarim,"Saat kunjungan kedua, ternyata area kunjungan kotor dan berantakan, sayang.",negative
+W0637,Taman Rekreasi Kalianget,"Yang paling aku suka, area parkir tertata rapi.",positive
+W0638,Dieng Plateau Theater,sy tiba bersama 3 orang dan sy masuk lewat antrean.!!,neutral
+W0639,Telaga Cebong,Pada kunjungan pertama saya saya merasa harga tiketnya sepadan dengan pengalaman.,positive
+W0640,Batu Pandang Ratapan Angin,"Pas mampir setelah makan: pengaturan pengunjung tertib, terima kasih.",positive
+W0641,Taman Rekreasi Kalianget,"Ketika datang siang hari: area kunjungan kotor dan berantakan, mohon diperhatikan.",negative
+W0642,Telaga Cebong,  saya memarkir kendaraan dan mencatat waktu kedatangan.  ,neutral
+W0643,Batu Pandang Ratapan Angin,Nggak nyangka harga tiketnya terasa terlalu mahal. Sayang sekali.,negative
+W0644,Taman Rekreasi Kalianget,"  Ketika mampir pagi hari, area kunjungan kotor dan berantakan. Saya kecewa.  ",negative
+W0645,Batu Pandang Ratapan Angin,"Saat berkunjung bulan lalu: saya mengamati lingkungan sekitar, lalu melanjutkan perjalanan.",neutral
+W0646,Telaga Warna,"PADA PERJALANAN KALI INI, SAYA MASUK LEWAT ANTREAN.",neutral
+W0647,Taman Rekreasi Kalianget,  Dalam kunjungan tersebut saya melakukan kunjungan.  ,neutral
+W0648,Dieng Plateau Theater,aku masuk dari pintu depan sekitar pukul 10.00.,neutral
+W0649,Bukit Sikunir,saya membaca papan petunjuk sambil menunggu teman.,neutral
+W0650,Dieng Plateau Theater,"Pas libur sekolah, ternyata antreannya cepat dan teratur, mantap.",positive
+W0651,Taman Rekreasi Kalianget,"  Waktu singgah sebentar, pelayanannya menyenangkan. Saya puas.  ",positive
+W0652,Batu Pandang Ratapan Angin,Nggak nyangka antreannya lama dan tidak teratur. Sayang sekali.,negative
+W0653,Telaga Warna,Saya kurang puas karena proses masuk ribet dan memakan waktu.,negative
+W0654,Agrowisata Tambi,"Awalnya berharap bagus, ternyata area kunjungan kotor dan berantakan.",negative
+W0655,Batu Pandang Ratapan Angin,saya berada di area wisata setelah tiba di kawasan wisata.,neutral
+W0656,Bukit Sikunir,aku melewati akses masuk selama kunjungan ke lokasi.,neutral
+W0657,Dieng Plateau Theater,fasilitasnya terawat dengan baik. boleh banget direkomendasikan.!!,positive
+W0658,Telaga Cebong,Kesannya buruk karena suasananya bikin tidak nyaman.,negative
+W0659,Telaga Cebong,"Yang paling mengganggu, harga tiketnya terasa terlalu mahal.",negative
+W0660,Dieng Plateau Theater,Worth it! pemandangannya indah.,positive
+W0661,Telaga Warna,"Ketika mampir pagi hari, aku memarkir kendaraan, kemudian mengambil foto.",neutral
+W0662,Dieng Plateau Theater,Catatan kunjungan: saya masuk lewat antrean.,neutral
+W0663,Telaga Cebong,Worth it! kondisi jalur terasa aman dan nyaman.,positive
+W0664,Agrowisata Tambi,"Catatan tambahan pengunjung nomor 3, saya datang bersama rombongan.",
+W0665,Bukit Sikunir,"Saat berkunjung bulan lalu: harga tiketnya terasa terlalu mahal, mohon diperhatikan.",negative
+W0666,Curug Sikarim,Ulasan tambahan 9: saya mampir sebentar sebelum pulang.,unknown
+W0667,Curug Sikarim,"Kami sampai pukul 12.15, lalu saya menggunakan layanan yang tersedia.",neutral
+W0668,Telaga Menjer,"MESKIPUN PERJALANAN AGAK JAUH, HARGA TIKETNYA SEPADAN DENGAN PENGALAMAN.",positive
+W0669,Taman Rekreasi Kalianget,"Pas libur sekolah, tempat istirahat nyaman. Saya puas.",positive
+W0670,Curug Sikarim,,positive
+W0671,Bukit Sikunir,saya berhenti untuk beristirahat sambil menunggu teman.,neutral
+W0672,Taman Rekreasi Kalianget,"Pada perjalanan kali ini, ternyata pengaturan pengunjung semrawut, sayang.",negative
+W0673,Curug Sikarim,"Walaupun bisa foto-foto, pengalaman kunjungan mengecewakan.",negative
+W0674,Telaga Cebong,"Pas libur sekolah, ternyata area kunjungan bersih dan rapi, mantap.",positive
+W0675,Taman Rekreasi Kalianget,lingkungan sekitar kurang terjaga. Semoga ada perbaikan.,negative
+W0676,Telaga Menjer,"Waktu rombongan kami tiba, ternyata petugasnya ramah dan membantu, mantap.",positive
+W0677,Batu Pandang Ratapan Angin,"yang paling sy suka, antreannya cepat dan teratur.!!",positive
+W0678,Telaga Warna,WAKTU DATANG BARENG TEMAN SAYA MERASA PETUGASNYA TIDAK RESPONSIF.,negative
+W0679,Telaga Cebong,"Waktu datang bareng teman: pengaturan pengunjung semrawut, mohon diperhatikan.",negative
+W0680,Batu Pandang Ratapan Angin,saya berjalan di area kunjungan; setelah itu saya pulang.,neutral
+W0681,Telaga Menjer,Kesannya baik karena petugasnya ramah dan membantu.,positive
+W0682,Dieng Plateau Theater,informasinya kurang jelas; pengalaman jadi mengecewakan.!!,negative
+W0683,Bukit Sikunir,Saya tiba bersama 4 orang dan saya berhenti untuk beristirahat.,neutral
+W0684,Bukit Sikunir,"Walaupun bisa foto-foto, antreannya lama dan ga teratur.",negative
+W0685,Telaga Warna,sy membeli tiket di loket; setelah itu sy pulang.!!,neutral
+W0686,Batu Pandang Ratapan Angin,"Waktu datang bareng teman: saya melakukan kunjungan, lalu melanjutkan perjalanan.",neutral
+W0687,Telaga Cebong,"PEMANDANGANNYA KURANG MENARIK, BIKIN KAPOK DATANG LAGI.",negative
+W0688,Batu Pandang Ratapan Angin,"Waktu singgah sebentar: saya melihat fasilitas yang tersedia, lalu melanjutkan perjalanan.",neutral
+W0689,Batu Pandang Ratapan Angin,"Pada perjalanan kali ini, saya membeli tiket di loket sebelum makan.",neutral
+W0690,Telaga Warna,"Kurang worth it, petunjuk arah membingungkan.",negative
+W0691,Curug Sikarim,Saya tiba bersama 3 orang dan saya memarkir kendaraan.,neutral
+W0692,Telaga Warna,"Walaupun bisa foto-foto, suasananya bikin tidak nyaman.",negative
+W0693,Curug Sikarim,"Waktu rombongan kami tiba, saya melakukan kunjungan, kemudian mengambil foto.",neutral
+W0694,Telaga Cebong,NGGAK NYANGKA AREA KUNJUNGAN BERSIH DAN RAPI. SENANG SEKALI!,positive
+W0695,Telaga Menjer,Nggak nyangka proses masuk praktis dan lancar. Senang sekali!,positive
+W0696,Telaga Cebong,"Catatan tambahan pengunjung nomor 5, saya datang bersama rombongan.",
+W0697,Telaga Cebong,"Waktu rombongan kami tiba, ternyata lingkungan sekitar kurang terjaga, sayang.",negative
+W0698,Dieng Plateau Theater,saya bertanya kepada petugas sambil menunggu teman.,neutral
+W0699,Telaga Menjer,Saya kasih apresiasi karena antreannya cepat dan teratur.,positive
+W0700,Batu Pandang Ratapan Angin,"pas mampir setelah makan: petugasnya ramah dan membantu, terima kasih.!!",positive
+W0701,Curug Sikarim,"Waktu jalan-jalan sendiri: suasananya bikin ga nyaman, mohon diperhatikan.",negative
+W0702,Taman Rekreasi Kalianget,Dalam kunjungan tersebut saya berhenti untuk beristirahat.,neutral
+W0703,Dieng Plateau Theater,DALAM KUNJUNGAN TERSEBUT SAYA BERADA DI AREA WISATA.,neutral
+W0704,Telaga Cebong,"Seneng sih, akses masuknya mudah dilalui.",positive
+W0705,Agrowisata Tambi,"Saat akhir pekan, ternyata petugasnya ramah dan membantu, mantap.",positive
+W0706,Telaga Menjer,"Yang paling mengganggu, lingkungan sekitar kurang terjaga.",negative
+W0707,Agrowisata Tambi,Catatan kunjungan: saya berhenti untuk beristirahat.,neutral
+W0708,Batu Pandang Ratapan Angin,Menurut saya akses masuknya sulit dilalui; kunjungan jadi tidak menyenangkan.,negative
+W0709,Telaga Warna,Pada hari itu aku berada di area wisata bersama rombongan.,neutral
+W0710,Bukit Sikunir,Waktu jalan-jalan sendiri saya merasa pengaturan pengunjung tertib.,positive
+W0711,Curug Sikarim,"Pada perjalanan kali ini: saya bertanya kepada petugas, lalu melanjutkan perjalanan.",neutral
+W0712,Telaga Warna,"Kemarin sore, ternyata akses masuknya mudah dilalui, mantap.",positive
+W0713,Dieng Plateau Theater,"Meskipun perjalanan agak jauh, informasinya jelas dan membantu.",positive
+W0714,Batu Pandang Ratapan Angin,"Ketika mampir pagi hari: suasananya nyaman dan menyenangkan, terima kasih.",positive
+W0715,Bukit Sikunir,"Saat liburan bersama keluarga, area kunjungan bersih dan rapi. Saya puas.",positive
+W0716,Taman Rekreasi Kalianget,petunjuk arah membingungkan menurut sy.!!,negative
+W0717,Telaga Menjer,Kesannya buruk karena area parkir sempit dan membingungkan.,negative
+W0718,Agrowisata Tambi,Worth it! area parkir tertata rapi.,positive
+W0719,Agrowisata Tambi,informasinya kurang jelas. Semoga ada perbaikan.,negative
+W0720,Agrowisata Tambi,SAAT KUNJUNGAN KEDUA DAN SAYA MELIHAT PENGUNJUNG LAIN.,neutral
+W0721,Telaga Menjer,SAYA TIBA BERSAMA 4 ORANG DAN SAYA MASUK DARI PINTU DEPAN.,neutral
+W0722,Batu Pandang Ratapan Angin,akses masuknya mudah dilalui; kunjungannya terasa menyenangkan.,positive
+W0723,Batu Pandang Ratapan Angin,tempat istirahat nyaman; kunjungannya terasa menyenangkan.,positive
+W0724,Dieng Plateau Theater,saya melewati akses masuk sekitar pukul 14.00.,neutral
+W0725,Telaga Menjer,saya membaca informasi wisata dan mencatat waktu kedatangan.,neutral
+W0726,Batu Pandang Ratapan Angin,Dalam kunjungan tersebut saya masuk lewat antrean.,neutral
+W0727,Telaga Menjer,Waktu datang bareng teman saya merasa lingkungan sekitar kurang terjaga.,negative
+W0728,Bukit Sikunir,"Sekitar 14.00 WIB, saya berhenti untuk beristirahat.",neutral
+W0729,Telaga Menjer,Waktu rombongan kami tiba saya merasa pemandangannya indah.,positive
+W0730,Telaga Warna,Waktu jalan-jalan sendiri saya merasa informasinya jelas dan membantu.,positive
+W0731,Agrowisata Tambi,"Saat akhir pekan, ternyata suasananya nyaman dan menyenangkan, mantap.",positive
+W0732,Taman Rekreasi Kalianget,Waktu rombongan kami tiba dan saya berada di area wisata.,neutral
+W0733,Telaga Warna,akses masuknya sulit dilalui; pengalaman jadi mengecewakan.,negative
+W0734,Bukit Sikunir,"pemandangannya indah, bikin pengin balik lagi.!!",positive
+W0735,Curug Sikarim,"Kemarin sore, ternyata antreannya lama dan tidak teratur, sayang.",negative
+W0736,Batu Pandang Ratapan Angin,Catatan kunjungan: saya melihat pemandangan.,neutral
+W0737,Agrowisata Tambi,saya melihat pemandangan dan mencatat waktu kedatangan.,neutral
+W0738,Batu Pandang Ratapan Angin,saya memarkir kendaraan setelah tiba di kawasan wisata.,neutral
+W0739,Dieng Plateau Theater,"Saat perjalanan dari kota: saya berhenti untuk beristirahat, lalu melanjutkan perjalanan.",neutral
+W0740,Batu Pandang Ratapan Angin,"Awalnya berharap bagus, ternyata akses masuknya sulit dilalui.",negative
+W0741,Telaga Warna,saya mengamati lingkungan sekitar; setelah itu saya pulang.,neutral
+W0742,Batu Pandang Ratapan Angin,Pas libur sekolah saya merasa harga tiketnya terasa terlalu mahal.,negative
+W0743,Batu Pandang Ratapan Angin,ketika datang siang hari sy merasa pengaturan pengunjung semrawut.!!,negative
+W0744,Curug Sikarim,,positive
+W0745,Telaga Menjer,"Saat akhir pekan, area parkir sempit dan membingungkan. Saya kecewa.",negative
+W0746,Bukit Sikunir,"Pas libur sekolah, ternyata petunjuk arah jelas dan mudah diikuti, mantap.",positive
+W0747,Dieng Plateau Theater,"Awalnya berharap bagus, ternyata tempat istirahat kurang nyaman.",negative
+W0748,Taman Rekreasi Kalianget,"Pada perjalanan kali ini, ternyata pengaturan pengunjung tertib, mantap.",positive
+W0749,Telaga Cebong,"  Ketika kami tiba di lokasi, saya melihat pemandangan.  ",neutral
+W0750,Curug Sikarim,"Kurang worth it, informasinya kurang jelas.",negative
+W0751,Taman Rekreasi Kalianget,Dalam kunjungan tersebut saya melihat fasilitas yang tersedia.,neutral
+W0752,Telaga Cebong,saya mengikuti jalur pengunjung sebelum meninggalkan lokasi.,neutral
+W0753,Taman Rekreasi Kalianget,"Pas libur sekolah, area kunjungan kotor dan berantakan. Saya kecewa.",negative
+W0754,Curug Sikarim,Kesannya buruk karena petugasnya tidak responsif.,negative
+W0755,Taman Rekreasi Kalianget,"Meskipun perjalanan agak jauh, proses masuk praktis dan lancar.",positive
+W0756,Dieng Plateau Theater,saya masuk lewat antrean sambil menunggu teman.,neutral
+W0757,Telaga Warna,"  Saat liburan bersama keluarga, saya menggunakan layanan yang tersedia sebelum makan.  ",neutral
+W0758,Batu Pandang Ratapan Angin,Dalam kunjungan tersebut saya melihat pengunjung lain.,neutral
+W0759,Batu Pandang Ratapan Angin,kondisi jalur terasa aman dan nyaman. Boleh banget direkomendasikan.,positive
+W0760,Batu Pandang Ratapan Angin,"Kami sampai pukul 14.00, lalu saya masuk lewat antrean.",neutral
+W0761,Telaga Menjer,"Kurang worth it, area parkir sempit dan membingungkan.",negative
+W0762,Agrowisata Tambi,Nggak nyangka kondisi jalur kurang nyaman dilalui. Sayang sekali.,negative
+W0763,Telaga Menjer,"  Pas libur sekolah, ternyata pelayanannya kurang menyenangkan, sayang.  ",negative
+W0764,Telaga Menjer,"Ketika kami tiba di lokasi, pengalaman kunjungan memuaskan. Saya puas.",positive
+W0765,Agrowisata Tambi,"Pas libur sekolah: area kunjungan bersih dan rapi, terima kasih.",positive
+W0766,Agrowisata Tambi,menurut sy lingkungan sekitar asri dan menyegarkan; pengalamannya berkesan.!!,positive
+W0767,Agrowisata Tambi,"Saat liburan bersama keluarga: akses masuknya mudah dilalui, terima kasih.",positive
+W0768,Bukit Sikunir,Nggak nyangka antreannya cepat dan teratur. Senang sekali!,positive
+W0769,Bukit Sikunir,"Ketika mampir pagi hari, saya memarkir kendaraan, kemudian mengambil foto.",neutral
+W0770,Curug Sikarim,Kesannya baik karena tempat istirahat nyaman.,positive
+W0771,Agrowisata Tambi,"Waktu singgah sebentar, harga tiketnya terasa terlalu mahal. Saya kecewa.",negative
+W0772,Taman Rekreasi Kalianget,"saat berkunjung bulan lalu, ternyata kondisi jalur kurang nyaman dilalui, syng.!!",negative
+W0773,Batu Pandang Ratapan Angin,aku berada di area wisata selama kunjungan ke lokasi.,neutral
+W0774,Taman Rekreasi Kalianget,Kesannya baik karena pengalaman kunjungan memuaskan.,positive
+W0775,Dieng Plateau Theater,"Meskipun perjalanan agak jauh, fasilitasnya terawat dengan baik.",positive
+W0776,Telaga Menjer,"Catatan tambahan pengunjung nomor 10, saya datang bersama rombongan.",
+W0777,Telaga Menjer,"Pas libur sekolah: informasinya kurang jelas, mohon diperhatikan.",negative
+W0778,Curug Sikarim,"Kemarin sore, aku melakukan kunjungan, kemudian mengambil foto.",neutral
+W0779,Batu Pandang Ratapan Angin,PROSES MASUK RIBET DAN MEMAKAN WAKTU; PENGALAMAN JADI MENGECEWAKAN.,negative
+W0780,Batu Pandang Ratapan Angin,Menurut aku akses masuknya sulit dilalui; kunjungan jadi ga menyenangkan.,negative
+W0781,Telaga Cebong,"kami sampai pukul 08.30, lalu sy membaca informasi wisata.!!",neutral
+W0782,Dieng Plateau Theater,Saya kasih apresiasi karena fasilitasnya terawat dengan baik.,positive
+W0783,Bukit Sikunir,tempat istirahat nyaman. Boleh banget direkomendasikan.,positive
+W0784,Batu Pandang Ratapan Angin,informasinya kurang jelas menurut saya.,negative
+W0785,Telaga Menjer,saya melihat pengunjung lain sekitar pukul 08.30.,neutral
+W0786,Curug Sikarim,Kesannya baik karena petunjuk arah jelas dan mudah diikuti.,positive
+W0787,Dieng Plateau Theater,Ulasan tambahan 1: saya mampir sebentar sebelum pulang.,unknown
+W0788,Bukit Sikunir,waktu liburan kemarin sy merasa proses masuk praktis dan lancar.!!,positive
+W0789,Taman Rekreasi Kalianget,Saya tiba bersama 2 orang dan saya masuk dari pintu depan.,neutral
+W0790,Curug Sikarim,"Kurang worth it, pengalaman kunjungan mengecewakan.",negative
+W0791,Taman Rekreasi Kalianget,"Saat berkunjung bulan lalu, saya melihat pemandangan, kemudian mengambil foto.",neutral
+W0792,Telaga Warna,"Pas libur sekolah, ternyata petugasnya ramah dan membantu, mantap.",positive
+W0793,Telaga Warna,"Seneng sih, lingkungan sekitar asri dan menyegarkan.",positive
+W0794,Telaga Menjer,"Awalnya berharap bagus, ternyata antreannya lama dan tidak teratur.",negative
+W0795,Curug Sikarim,Saya tiba bersama 4 orang dan saya melakukan kunjungan.,neutral
+W0796,Telaga Cebong,"Pada perjalanan kali ini: petugasnya ramah dan membantu, terima kasih.",positive
+W0797,Telaga Warna,"Waktu datang bareng teman, ternyata informasinya kurang jelas, sayang.",negative
+W0798,Bukit Sikunir,tempat istirahat kurang nyaman; pengalaman jadi mengecewakan.,negative
+W0799,Dieng Plateau Theater,"Kami sampai pukul 10.00, lalu saya memarkir kendaraan.",neutral
+W0800,Telaga Cebong,Menurut saya petunjuk arah membingungkan; kunjungan jadi tidak menyenangkan.,negative
+W0801,Batu Pandang Ratapan Angin,"Kami sampai pukul 07.00, lalu saya memarkir kendaraan.",neutral
+W0802,Taman Rekreasi Kalianget,Menurut saya kondisi jalur kurang nyaman dilalui; kunjungan jadi tidak menyenangkan.,negative
+W0803,Batu Pandang Ratapan Angin,"Walaupun bisa foto-foto, akses masuknya sulit dilalui.",negative
+W0804,Telaga Cebong,aku membaca informasi wisata sekitar pukul 15.30.,neutral
+W0805,Curug Sikarim,"Saat liburan bersama keluarga, saya bertanya kepada petugas, kemudian mengambil foto.",neutral
+W0806,Bukit Sikunir,"  area parkir sempit dan membingungkan, bikin kapok datang lagi.  ",negative
+W0807,Bukit Sikunir,"Sekitar 10.00 WIB, aku mengamati lingkungan sekitar.",neutral
+W0808,Batu Pandang Ratapan Angin,"Saat berkunjung bulan lalu, saya melakukan kunjungan sebelum makan.",neutral
+W0809,Telaga Cebong,Saat liburan bersama keluarga saya merasa kondisi jalur terasa aman dan nyaman.,positive
+W0810,Batu Pandang Ratapan Angin,"Ketika datang siang hari, ternyata akses masuknya mudah dilalui, mantap.",positive
+W0811,Taman Rekreasi Kalianget,Waktu rombongan kami tiba saya merasa area kunjungan bersih dan rapi.,positive
+W0812,Dieng Plateau Theater,Saat akhir pekan saya merasa akses masuknya sulit dilalui.,negative
+W0813,Agrowisata Tambi,"  Kurang worth it, lingkungan sekitar kurang terjaga.  ",negative
+W0814,Taman Rekreasi Kalianget,"Kemarin sore, ternyata kondisi jalur kurang nyaman dilalui, sayang.",negative
+W0815,Telaga Menjer,"Waktu singgah sebentar, saya membaca papan petunjuk, kemudian mengambil foto.",neutral
+W0816,Bukit Sikunir,sy kasih apresiasi karena kondisi jalur terasa aman dan nyaman.!!,positive
+W0817,Curug Sikarim,"Pas mampir setelah makan, ternyata pengalaman kunjungan memuaskan, mantap.",positive
+W0818,Taman Rekreasi Kalianget,Menurut saya area parkir sempit dan membingungkan; kunjungan jadi tidak menyenangkan.,negative
+W0819,Agrowisata Tambi,"pas libur sekolah: fasilitasnya terawat dengan baik, terima kasih.!!",positive
+W0820,Bukit Sikunir,  Pada perjalanan kali ini saya merasa pengaturan pengunjung tertib.  ,positive
+W0821,Telaga Cebong,  Nggak nyangka akses masuknya sulit dilalui. Sayang sekali.  ,negative
+W0822,Taman Rekreasi Kalianget,"Saat akhir pekan: pengalaman kunjungan memuaskan, terima kasih.",positive
+W0823,Telaga Cebong,"Pada kunjungan pertama saya, ternyata pelayanannya menyenangkan, mantap.",positive
+W0824,Taman Rekreasi Kalianget,"  Kecewa sih, pengaturan pengunjung semrawut.  ",negative
+W0825,Taman Rekreasi Kalianget,Waktu singgah sebentar saya merasa kondisi jalur kurang nyaman dilalui.,negative
+W0826,Batu Pandang Ratapan Angin,Nggak nyangka petunjuk arah jelas dan mudah diikuti. Senang sekali!,positive
+W0827,Bukit Sikunir,"awalnya ragu, ternyata akses masuknya mudah dilalui.!!",positive
+W0828,Dieng Plateau Theater,pengaturan pengunjung semrawut; pengalaman jadi mengecewakan.,negative
+W0829,Batu Pandang Ratapan Angin,Pada perjalanan kali ini saya merasa proses masuk praktis dan lancar.,positive
+W0830,Telaga Cebong,"Waktu jalan-jalan sendiri, ternyata akses masuknya sulit dilalui, sayang.",negative
+W0831,Batu Pandang Ratapan Angin,Pada kunjungan pertama saya saya merasa akses masuknya sulit dilalui.,negative
+W0832,Bukit Sikunir,Nggak nyangka area kunjungan kotor dan berantakan. Sayang sekali.,negative
+W0833,Dieng Plateau Theater,Ketika mampir pagi hari saya merasa pelayanannya menyenangkan.,positive
+W0834,Taman Rekreasi Kalianget,"Saat berkunjung bulan lalu, saya masuk lewat antrean sebelum makan.",neutral
+W0835,Telaga Warna,Menurut saya petugasnya tidak responsif; kunjungan jadi tidak menyenangkan.,negative
+W0836,Telaga Menjer,"Kami sampai pukul 08.30, lalu saya masuk dari pintu depan.",neutral
+W0837,Agrowisata Tambi,,neutral
+W0838,Taman Rekreasi Kalianget,Saya kurang puas karena area kunjungan kotor dan berantakan.,negative
+W0839,Batu Pandang Ratapan Angin,"Saat perjalanan dari kota: harga tiketnya sepadan dengan pengalaman, terima kasih.",positive
+W0840,Dieng Plateau Theater,"Saat akhir pekan: suasananya nyaman dan menyenangkan, terima kasih.",positive
+W0841,Taman Rekreasi Kalianget,Saya tiba bersama 6 orang dan saya masuk dari pintu depan.,neutral
+W0842,Telaga Cebong,"  Waktu singgah sebentar, lingkungan sekitar asri dan menyegarkan. Saya puas.  ",positive
+W0843,Telaga Cebong,"Kemarin sore, ternyata area parkir sempit dan membingungkan, sayang.",negative
+W0844,Taman Rekreasi Kalianget,Saya tiba bersama 8 orang dan saya membeli tiket di loket.,neutral
+W0845,Agrowisata Tambi,Saya kasih apresiasi karena area kunjungan bersih dan rapi.,positive
+W0846,Taman Rekreasi Kalianget,Nggak nyangka pengalaman kunjungan mengecewakan. Sayang sekali.,negative
+W0847,Curug Sikarim,fasilitasnya terawat dengan baik; kunjungannya terasa menyenangkan.!!,positive
+W0848,Batu Pandang Ratapan Angin,"Waktu singgah sebentar: petunjuk arah membingungkan, mohon diperhatikan.",negative
+W0849,Taman Rekreasi Kalianget,"SENENG SIH, PENGALAMAN KUNJUNGAN MEMUASKAN.",positive
+W0850,Batu Pandang Ratapan Angin,  saya berada di area wisata sebelum meninggalkan lokasi.  ,neutral
+W0851,Curug Sikarim,"Waktu liburan kemarin, ternyata pelayanannya menyenangkan, mantap.",positive
+W0852,Bukit Sikunir,saya masuk lewat antrean dan mencatat waktu kedatangan.,neutral
+W0853,Bukit Sikunir,"Waktu rombongan kami tiba: pemandangannya indah, terima kasih.",positive
+W0854,Bukit Sikunir,pengaturan pengunjung tertib. Boleh banget direkomendasikan.,positive
+W0855,Bukit Sikunir,sy mengikuti jalur pengunjung sebelum meninggalkan lokasi.!!,neutral
+W0856,Bukit Sikunir,"  Seneng sih, tempat istirahat nyaman.  ",positive
+W0857,Batu Pandang Ratapan Angin,Kesannya baik karena area kunjungan bersih dan rapi.,positive
+W0858,Bukit Sikunir,"Ketika mampir pagi hari, saya memarkir kendaraan, kemudian mengambil foto.",neutral
+W0859,Taman Rekreasi Kalianget,"Yang paling mengganggu, suasananya bikin tidak nyaman.",negative
+W0860,Batu Pandang Ratapan Angin,area kunjungan kotor dan berantakan menurut saya.,negative
+W0861,Agrowisata Tambi,"Tidak menyesal datang, fasilitasnya terawat dengan baik.",positive
+W0862,Telaga Warna,area parkir tertata rapi banget menurut saya.,positive
+W0863,Bukit Sikunir,"Awalnya berharap bagus, ternyata pemandangannya kurang menarik.",negative
+W0864,Dieng Plateau Theater,"TIDAK MENYESAL DATANG, HARGA TIKETNYA SEPADAN DENGAN PENGALAMAN.",positive
+W0865,Telaga Menjer,Pas libur sekolah saya merasa area parkir sempit dan membingungkan.,negative
+W0866,Taman Rekreasi Kalianget,Ketika mampir pagi hari saya merasa harga tiketnya sepadan dengan pengalaman.,positive
+W0867,Telaga Cebong,"Saat liburan bersama keluarga: informasinya kurang jelas, mohon diperhatikan.",negative
+W0868,Taman Rekreasi Kalianget,"Waktu jalan-jalan sendiri, saya berada di area wisata sebelum makan.",neutral
+W0869,Telaga Menjer,"Awalnya berharap bagus, ternyata pengaturan pengunjung semrawut.",negative
+W0870,Telaga Cebong,harga tiketnya terasa terlalu mahal. Semoga ada perbaikan.,negative
+W0871,Telaga Menjer,"YANG PALING MENGGANGGU, INFORMASINYA KURANG JELAS.",negative
+W0872,Dieng Plateau Theater,"Ketika mampir pagi hari, saya bertanya kepada petugas sebelum makan.",neutral
+W0873,Curug Sikarim,"Waktu jalan-jalan sendiri, ternyata petunjuk arah jelas dan mudah diikuti, mantap.",positive
+W0874,Telaga Menjer,suasananya nyaman dan menyenangkan banget menurut saya.,positive
+W0875,Telaga Cebong,"Pada kunjungan pertama saya: petugasnya ramah dan membantu, terima kasih.",positive
+W0876,Batu Pandang Ratapan Angin,"Waktu singgah sebentar, saya melihat fasilitas yang tersedia, kemudian mengambil foto.",neutral
+W0877,Taman Rekreasi Kalianget,"Saat kunjungan kedua: area parkir tertata rapi, terima kasih.",positive
+W0878,Bukit Sikunir,kesannya baik karena antreannya cepat dan teratur.!!,positive
+W0879,Taman Rekreasi Kalianget,saya berada di area wisata; setelah itu saya pulang.,neutral
+W0880,Agrowisata Tambi,"Yang paling saya suka, suasananya nyaman dan menyenangkan.",positive
+W0881,Agrowisata Tambi,Worth it! pengaturan pengunjung tertib.,positive
+W0882,Taman Rekreasi Kalianget,"  Waktu liburan kemarin: akses masuknya mudah dilalui, terima kasih.  ",positive
+W0883,Agrowisata Tambi,"Tidak sesuai ekspektasi, fasilitasnya kurang terawat.",negative
+W0884,Curug Sikarim,"Kami sampai pukul 08.30, lalu aku mengamati lingkungan sekitar.",neutral
+W0885,Batu Pandang Ratapan Angin,Nggak nyangka akses masuknya mudah dilalui. Senang sekali!,positive
+W0886,Telaga Warna,"Saat berkunjung bulan lalu: area kunjungan bersih dan rapi, terima kasih.",positive
+W0887,Taman Rekreasi Kalianget,Kesannya baik karena informasinya jelas dan membantu.,positive
+W0888,Curug Sikarim,"Kemarin sore, pemandangannya indah. Saya puas.",positive
+W0889,Telaga Warna,Waktu singgah sebentar saya merasa harga tiketnya terasa terlalu mahal.,negative
+W0890,Curug Sikarim,"Pas libur sekolah: lingkungan sekitar asri dan menyegarkan, terima kasih.",positive
+W0891,Taman Rekreasi Kalianget,"pas mampir setelah makan, sy berjalan di area kunjungan sebelum makan.!!",neutral
+W0892,Telaga Cebong,"walaupun bisa foto-foto, area kunjungan kotor dan berantakan.!!",negative
+W0893,Dieng Plateau Theater,"Saat berkunjung bulan lalu, ternyata informasinya kurang jelas, sayang.",negative
+W0894,Telaga Menjer,"Saat perjalanan dari kota, saya bertanya kepada petugas.",neutral
+W0895,Batu Pandang Ratapan Angin,Saya kurang puas karena antreannya lama dan tidak teratur.,negative
+W0896,Curug Sikarim,"Kurang worth it, pemandangannya kurang menarik.",negative
+W0897,Telaga Cebong,Ulasan tambahan 15: saya mampir sebentar sebelum pulang.,unknown
+W0898,Bukit Sikunir,Kesannya buruk karena proses masuk ribet dan memakan waktu.,negative
+W0899,Telaga Warna,Waktu rombongan kami tiba saya merasa pengalaman kunjungan memuaskan.,positive
+W0900,Telaga Warna,harga tiketnya terasa terlalu mahal; pengalaman jadi mengecewakan.,negative
+W0901,Telaga Menjer,SAYA MEMARKIR KENDARAAN SEKITAR PUKUL 14.00.,neutral
+W0902,Curug Sikarim,Saya tiba bersama 2 orang dan saya melihat pemandangan.,neutral
+W0903,Curug Sikarim,"ketika datang siang hari, sy berhenti untuk beristirahat.!!",neutral
+W0904,Bukit Sikunir,saya berada di area wisata selama kunjungan ke lokasi.,neutral
+W0905,Bukit Sikunir,"Pas mampir setelah makan: petunjuk arah jelas dan mudah diikuti, terima kasih.",positive
+W0906,Taman Rekreasi Kalianget,"Pada perjalanan kali ini: antreannya lama dan tidak teratur, mohon diperhatikan.",negative
+W0907,Agrowisata Tambi,suasananya nyaman dan menyenangkan; kunjungannya terasa menyenangkan.,positive
+W0908,Curug Sikarim,"Walaupun bisa foto-foto, petugasnya tidak responsif.",negative
+W0909,Telaga Menjer,Saya kasih apresiasi karena pengaturan pengunjung tertib.,positive
+W0910,Dieng Plateau Theater,saya memarkir kendaraan sekitar pukul 07.00.,neutral
+W0911,Telaga Cebong,saya melihat fasilitas yang tersedia sambil menunggu teman.,neutral
+W0912,Dieng Plateau Theater,saya menggunakan layanan yang tersedia; setelah itu saya pulang.,neutral
+W0913,Dieng Plateau Theater,"Saat perjalanan dari kota, saya melihat pemandangan.",neutral
+W0914,Bukit Sikunir,"Saat kunjungan kedua: saya melihat pemandangan, lalu melanjutkan perjalanan.",neutral
+W0915,Telaga Menjer,  Pas libur sekolah dan saya berjalan di area kunjungan.  ,neutral
+W0916,Telaga Cebong,"Waktu liburan kemarin, saya bertanya kepada petugas sebelum makan.",neutral
+W0917,Taman Rekreasi Kalianget,Kesannya buruk karena pelayanannya kurang menyenangkan.,negative
+W0918,Telaga Menjer,saya melihat fasilitas yang tersedia selama kunjungan ke lokasi.,neutral
+W0919,Dieng Plateau Theater,Menurut saya fasilitasnya terawat dengan baik; pengalamannya berkesan.,positive
+W0920,Taman Rekreasi Kalianget,"Saat akhir pekan: proses masuk ribet dan memakan waktu, mohon diperhatikan.",negative
+W0921,Telaga Cebong,saya menggunakan layanan yang tersedia sebelum meninggalkan lokasi.,neutral
+W0922,Bukit Sikunir,"Ketika datang siang hari: kondisi jalur terasa aman dan nyaman, terima kasih.",positive
+W0923,Agrowisata Tambi,saya mengikuti jalur pengunjung sambil menunggu teman.,neutral
+W0924,Batu Pandang Ratapan Angin,"Pada perjalanan kali ini: antreannya cepat dan teratur, terima kasih.",positive
+W0925,Agrowisata Tambi,"Pada kunjungan pertama saya, pelayanannya menyenangkan. Saya puas.",positive
+W0926,Agrowisata Tambi,"Pada perjalanan kali ini, saya membeli tiket di loket.",neutral
+W0927,Batu Pandang Ratapan Angin,Waktu singgah sebentar dan saya melakukan kunjungan.,neutral
+W0928,Telaga Cebong,"Ketika kami tiba di lokasi, area parkir sempit dan membingungkan. Saya kecewa.",negative
+W0929,Telaga Warna,fasilitasnya terawat dengan baik banget menurut sy.!!,positive
+W0930,Taman Rekreasi Kalianget,"Waktu singgah sebentar, ternyata harga tiketnya terasa terlalu mahal, sayang.",negative
+W0931,Batu Pandang Ratapan Angin,"Ketika mampir pagi hari, ternyata pengaturan pengunjung tertib, mantap.",positive
+W0932,Bukit Sikunir,Pas mampir setelah makan saya merasa harga tiketnya sepadan dengan pengalaman.,positive
+W0933,Telaga Menjer,"Ketika kami tiba di lokasi, pengaturan pengunjung tertib. Saya puas.",positive
+W0934,Telaga Cebong,"Kami sampai pukul 12.15, lalu saya melihat pengunjung lain.",neutral
+W0935,Telaga Cebong,Pas libur sekolah dan saya mengamati lingkungan sekitar.,neutral
+W0936,Telaga Warna,"Waktu datang bareng teman, antreannya lama dan tidak teratur. Saya kecewa.",negative
+W0937,Batu Pandang Ratapan Angin,"Saat berkunjung bulan lalu, ternyata informasinya jelas dan membantu, mantap.",positive
+W0938,Telaga Warna,"Awalnya berharap bagus, ternyata area parkir sempit dan membingungkan.",negative
+W0939,Telaga Cebong,"Saat akhir pekan: pemandangannya kurang menarik, mohon diperhatikan.",negative
+W0940,Curug Sikarim,"Kurang worth it, akses masuknya sulit dilalui.",negative
+W0941,Taman Rekreasi Kalianget,Pas mampir setelah makan aku merasa area kunjungan kotor dan berantakan.,negative
+W0942,Agrowisata Tambi,"harga tiketnya sepadan dengan pengalaman, bikin pengin balik lagi.",positive
+W0943,Telaga Warna,"Kemarin sore: pemandangannya kurang menarik, mohon diperhatikan.",negative
+W0944,Dieng Plateau Theater,pengalaman kunjungan memuaskan banget menurut saya.,positive
+W0945,Bukit Sikunir,"Waktu singgah sebentar, saya melewati akses masuk sebelum makan.",neutral
+W0946,Telaga Warna,"Catatan tambahan pengunjung nomor 13, saya datang bersama rombongan.",
+W0947,Agrowisata Tambi,"sekitar 14.00 wib, sy membaca papan petunjuk.!!",neutral
+W0948,Telaga Menjer,Waktu liburan kemarin saya merasa tempat istirahat nyaman.,positive
+W0949,Telaga Menjer,"Saat liburan bersama keluarga, ternyata area kunjungan bersih dan rapi, mantap.",positive
+W0950,Telaga Warna,saya bertanya kepada petugas selama kunjungan ke lokasi.,neutral
+W0951,Bukit Sikunir,"Ketika datang siang hari: pelayanannya menyenangkan, terima kasih.",positive
+W0952,Curug Sikarim,Saya kurang puas karena petunjuk arah membingungkan.,negative
+W0953,Batu Pandang Ratapan Angin,Menurut aku lingkungan sekitar kurang terjaga; kunjungan jadi ga menyenangkan.,negative
+W0954,Telaga Menjer,Pada hari itu saya berhenti untuk beristirahat bersama rombongan.,neutral
+W0955,Dieng Plateau Theater,Ketika datang siang hari dan saya melihat fasilitas yang tersedia.,neutral
+W0956,Taman Rekreasi Kalianget,petunjuk arah jelas dan mudah diikuti. boleh banget direkomendasikan.!!,positive
+W0957,Taman Rekreasi Kalianget,"Saat perjalanan dari kota: saya memarkir kendaraan, lalu melanjutkan perjalanan.",neutral
+W0958,Batu Pandang Ratapan Angin,"Saat berkunjung bulan lalu, suasananya bikin tidak nyaman. Saya kecewa.",negative
+W0959,Agrowisata Tambi,"Tidak menyesal datang, pemandangannya indah.",positive
+W0960,Agrowisata Tambi,"Waktu rombongan kami tiba, tempat istirahat nyaman. Saya puas.",positive
+W0961,Telaga Cebong,Worth it! antreannya cepat dan teratur.,positive
+W0962,Curug Sikarim,"pengalaman kunjungan memuaskan, bikin pengin balik lagi.",positive
+W0963,Batu Pandang Ratapan Angin,"Pas mampir setelah makan: saya masuk dari pintu depan, lalu melanjutkan perjalanan.",neutral
+W0964,Taman Rekreasi Kalianget,"Meskipun perjalanan agak jauh, suasananya nyaman dan menyenangkan.",positive
+W0965,Batu Pandang Ratapan Angin,"Yang paling mengganggu, pemandangannya kurang menarik.",negative
+W0966,Telaga Warna,"Sekitar 15.30 WIB, saya masuk dari pintu depan.",neutral
+W0967,Curug Sikarim,sy kasih apresiasi karena petunjuk arah jelas dan mudah diikuti.!!,positive
+W0968,Agrowisata Tambi,"Ketika datang siang hari, ternyata pengaturan pengunjung tertib, mantap.",positive
+W0969,Bukit Sikunir,saya berhenti untuk beristirahat setelah tiba di kawasan wisata.,neutral
+W0970,Curug Sikarim,pelayanannya menyenangkan; kunjungannya terasa menyenangkan.,positive
+W0971,Agrowisata Tambi,"ketika datang siang hari, antreannya lama dan tdk teratur. sy kecewa.!!",negative
+W0972,Telaga Cebong,"Walaupun bisa foto-foto, informasinya kurang jelas.",negative
+W0973,Telaga Warna,"Kemarin sore, saya membaca papan petunjuk, kemudian mengambil foto.",neutral
+W0974,Telaga Warna,"Waktu jalan-jalan sendiri, antreannya cepat dan teratur. Saya puas.",positive
+W0975,Telaga Warna,Waktu datang bareng teman dan aku melewati akses masuk.,neutral
+W0976,Telaga Cebong,"Saat perjalanan dari kota, lingkungan sekitar kurang terjaga. Saya kecewa.",negative
+W0977,Bukit Sikunir,Ketika mampir pagi hari dan saya mengamati lingkungan sekitar.,neutral
+W0978,Taman Rekreasi Kalianget,"Awalnya ragu, ternyata proses masuk praktis dan lancar.",positive
+W0979,Telaga Cebong,Saya kurang puas karena tempat istirahat kurang nyaman.,negative
+W0980,Taman Rekreasi Kalianget,"Ketika mampir pagi hari, antreannya cepat dan teratur. Saya puas.",positive
+W0981,Telaga Cebong,saya membaca informasi wisata sekitar pukul 10.00.,neutral
+W0982,Curug Sikarim,"Saat liburan bersama keluarga, saya menggunakan layanan yang tersedia, kemudian mengambil foto.",neutral
+W0983,Telaga Warna,"tdk sesuai ekspektasi, fasilitasnya kurang terawat.!!",negative
+W0984,Dieng Plateau Theater,"Tidak menyesal datang, petunjuk arah jelas dan mudah diikuti.",positive
+W0985,Agrowisata Tambi,"Kami sampai pukul 10.00, lalu saya masuk dari pintu depan.",neutral
+W0986,Dieng Plateau Theater,"  Waktu singgah sebentar, pengalaman kunjungan memuaskan. Saya puas.  ",positive
+W0987,Telaga Warna,"informasinya kurang jelas, bikin kapok datang lagi.",negative
+W0988,Curug Sikarim,Waktu jalan-jalan sendiri saya merasa tempat istirahat nyaman.,positive
+W0989,Batu Pandang Ratapan Angin,"Waktu singgah sebentar: saya mengamati lingkungan sekitar, lalu melanjutkan perjalanan.",neutral
+W0990,Telaga Warna,"AWALNYA BERHARAP BAGUS, TERNYATA FASILITASNYA KURANG TERAWAT.",negative
+W0991,Telaga Cebong,  Saya kasih apresiasi karena area parkir tertata rapi.  ,positive
+W0992,Taman Rekreasi Kalianget,Nggak nyangka lingkungan sekitar kurang terjaga. Sayang sekali.,negative
+W0993,Batu Pandang Ratapan Angin,Saya kasih apresiasi karena harga tiketnya sepadan dengan pengalaman.,positive
+W0994,Agrowisata Tambi,"Ketika datang siang hari: kondisi jalur kurang nyaman dilalui, mohon diperhatikan.",negative
+W0995,Telaga Menjer,"Yang paling aku suka, pelayanannya menyenangkan.",positive
+W0996,Telaga Warna,"Awalnya ragu, ternyata suasananya nyaman dan menyenangkan.",positive
+W0997,Bukit Sikunir,"Yang paling mengganggu, petugasnya tidak responsif.",negative
+W0998,Telaga Cebong,  Waktu datang bareng teman saya merasa antreannya lama dan tidak teratur.  ,negative
+W0999,Telaga Menjer,"Kami sampai pukul 08.30, lalu saya masuk dari pintu depan.",neutral
+W1000,Curug Sikarim,"Waktu datang bareng teman: petunjuk arah jelas dan mudah diikuti, terima kasih.",positive
+W1001,Dieng Plateau Theater,Ketika datang siang hari dan saya menggunakan layanan yang tersedia.,neutral
+W1002,Dieng Plateau Theater,"Saat akhir pekan: kondisi jalur terasa aman dan nyaman, terima kasih.",positive
+W1003,Dieng Plateau Theater,saya melihat pengunjung lain sambil menunggu teman.,neutral
+W1004,Batu Pandang Ratapan Angin,area kunjungan bersih dan rapi. Boleh banget direkomendasikan.,positive
+W1005,Agrowisata Tambi,"  Yang paling mengganggu, antreannya lama dan tidak teratur.  ",negative
+W1006,Telaga Warna,"pelayanannya menyenangkan, bikin pengin balik lagi.",positive
+W1007,Taman Rekreasi Kalianget,Saya kurang puas karena antreannya lama dan ga teratur.,negative
+W1008,Bukit Sikunir,Saat akhir pekan saya merasa petunjuk arah jelas dan mudah diikuti.,positive
+W1009,Batu Pandang Ratapan Angin,area parkir tertata rapi; kunjungannya terasa menyenangkan.,positive
+W1010,Agrowisata Tambi,Waktu jalan-jalan sendiri dan saya bertanya kepada petugas.,neutral
+W1011,Bukit Sikunir,"Waktu singgah sebentar, akses masuknya mudah dilalui. Saya puas.",positive
+W1012,Agrowisata Tambi,petugasnya tidak responsif menurut saya.,negative
+W1013,Telaga Cebong,suasananya bikin tidak nyaman; pengalaman jadi mengecewakan.,negative
+W1014,Curug Sikarim,"pas libur sekolah, fasilitasnya terawat dengan baik. sy puas.!!",positive
+W1015,Bukit Sikunir,SAYA BERJALAN DI AREA KUNJUNGAN SELAMA KUNJUNGAN KE LOKASI.,neutral
+W1016,Telaga Menjer,"akses masuknya sulit dilalui, bikin kapok datang lagi.",negative
+W1017,Agrowisata Tambi,"petunjuk arah membingungkan, bikin kapok datang lagi.",negative
+W1018,Telaga Menjer,suasananya bikin ga nyaman menurut aku.,negative
+W1019,Curug Sikarim,"Saat kunjungan kedua, lingkungan sekitar asri dan menyegarkan. Saya puas.",positive
+W1020,Dieng Plateau Theater,Worth it! lingkungan sekitar asri dan menyegarkan.,positive
+W1021,Telaga Warna,Kesannya buruk karena pengalaman kunjungan mengecewakan.,negative
+W1022,Dieng Plateau Theater,saya membaca informasi wisata sebelum meninggalkan lokasi.,neutral
+W1023,Bukit Sikunir,worth it! suasananya nyaman dan menyenangkan.!!,positive
+W1024,Bukit Sikunir,"Ketika datang siang hari, saya berjalan di area kunjungan.",neutral
+W1025,Telaga Warna,menurut sy area kunjungan bersih dan rapi; pengalamannya berkesan.!!,positive
+W1026,Telaga Menjer,saya membeli tiket di loket setelah tiba di kawasan wisata.,neutral
+W1027,Telaga Menjer,"Waktu singgah sebentar, fasilitasnya terawat dengan baik. Saya puas.",positive
+W1028,Agrowisata Tambi,saya berada di area wisata sekitar pukul 10.00.,neutral
+W1029,Telaga Cebong,Menurut saya harga tiketnya terasa terlalu mahal; kunjungan jadi tidak menyenangkan.,negative
+W1030,Telaga Warna,Pada perjalanan kali ini saya merasa informasinya kurang jelas.,negative
+W1031,Agrowisata Tambi,"Yang paling aku suka, informasinya jelas dan membantu.",positive
+W1032,Taman Rekreasi Kalianget,"Saat akhir pekan, saya membeli tiket di loket sebelum makan.",neutral
+W1033,Bukit Sikunir,"Kurang worth it, petugasnya tidak responsif.",negative
+W1034,Telaga Cebong,Saya tiba bersama 4 orang dan saya membaca papan petunjuk.,neutral
+W1035,Curug Sikarim,saya membaca papan petunjuk sekitar pukul 07.00.,neutral
+W1036,Telaga Menjer,"yang paling sy suka, proses masuk praktis dan lancar.!!",positive
+W1037,Taman Rekreasi Kalianget,"Waktu jalan-jalan sendiri: harga tiketnya terasa terlalu mahal, mohon diperhatikan.",negative
+W1038,Telaga Menjer,"Saat kunjungan kedua: tempat istirahat nyaman, terima kasih.",positive
+W1039,Telaga Menjer,"WAKTU DATANG BARENG TEMAN, PEMANDANGANNYA INDAH. SAYA PUAS.",positive
+W1040,Bukit Sikunir,"Meskipun perjalanan agak jauh, antreannya cepat dan teratur.",positive
+W1041,Agrowisata Tambi,suasananya nyaman dan menyenangkan; kunjungannya terasa menyenangkan.,positive
+W1042,Telaga Cebong,pemandangannya indah. Boleh bgt direkomendasikan.,positive
+W1043,Batu Pandang Ratapan Angin,"Kami sampai pukul 10.00, lalu saya berada di area wisata.",neutral
+W1044,Bukit Sikunir,Saya tiba bersama 4 orang dan saya memarkir kendaraan.,neutral
+W1045,Dieng Plateau Theater,Dalam kunjungan tersebut saya berjalan di area kunjungan.,neutral
+W1046,Batu Pandang Ratapan Angin,Saya tiba bersama 8 orang dan saya masuk lewat antrean.,neutral
+W1047,Telaga Menjer,Worth it! tempat istirahat nyaman.,positive
+W1048,Taman Rekreasi Kalianget,"Kami sampai pukul 15.30, lalu saya melewati akses masuk.",neutral
+W1049,Dieng Plateau Theater,"Yang paling aku suka, area kunjungan bersih dan rapi.",positive
+W1050,Batu Pandang Ratapan Angin,Kesannya buruk karena pengaturan pengunjung semrawut.,negative
+W1051,Telaga Cebong,"  Yang paling saya suka, informasinya jelas dan membantu.  ",positive
+W1052,Batu Pandang Ratapan Angin,"KETIKA DATANG SIANG HARI, KONDISI JALUR TERASA AMAN DAN NYAMAN. SAYA PUAS.",positive
+W1053,Telaga Warna,  Saya tiba bersama 8 orang dan saya mengamati lingkungan sekitar.  ,neutral
+W1054,Taman Rekreasi Kalianget,saya mengamati lingkungan sekitar sambil menunggu teman.,neutral
+W1055,Agrowisata Tambi,petunjuk arah membingungkan; pengalaman jadi mengecewakan.,negative
+W1056,Telaga Menjer,"Meskipun perjalanan agak jauh, lingkungan sekitar asri dan menyegarkan.",positive
+W1057,Dieng Plateau Theater,,neutral
+W1058,Telaga Warna,,negative
+W1059,Batu Pandang Ratapan Angin,  Saat akhir pekan saya merasa fasilitasnya kurang terawat.  ,negative
+W1060,Telaga Menjer,Pada hari itu saya mengamati lingkungan sekitar bersama rombongan.,neutral
+W1061,Telaga Warna,"Kami sampai pukul 15.30, lalu saya bertanya kepada petugas.",neutral
+W1062,Dieng Plateau Theater,"Ketika mampir pagi hari: area kunjungan kotor dan berantakan, mohon diperhatikan.",negative
+W1063,Agrowisata Tambi,"Walaupun bisa foto-foto, lingkungan sekitar kurang terjaga.",negative
+W1064,Batu Pandang Ratapan Angin,"Saat akhir pekan: saya membaca papan petunjuk, lalu melanjutkan perjalanan.",neutral
+W1065,Batu Pandang Ratapan Angin,"Tidak menyesal datang, kondisi jalur terasa aman dan nyaman.",positive
+W1066,Telaga Cebong,saya melakukan kunjungan dan mencatat waktu kedatangan.,neutral
+W1067,Bukit Sikunir,"Pada perjalanan kali ini, ternyata pemandangannya kurang menarik, sayang.",negative
+W1068,Bukit Sikunir,Ketika datang siang hari dan saya melewati akses masuk.,neutral
+W1069,Batu Pandang Ratapan Angin,Waktu liburan kemarin dan saya mengamati lingkungan sekitar.,neutral
+W1070,Bukit Sikunir,Waktu liburan kemarin saya merasa proses masuk praktis dan lancar.,positive
+W1071,Batu Pandang Ratapan Angin,Waktu datang bareng teman saya merasa pengaturan pengunjung tertib.,positive
+W1072,Taman Rekreasi Kalianget,saya melihat pemandangan sambil menunggu teman.,neutral
+W1073,Telaga Cebong,"Ketika datang siang hari: saya memarkir kendaraan, lalu melanjutkan perjalanan.",neutral
+W1074,Agrowisata Tambi,sy tiba bersama 3 orang dan sy melihat fasilitas yang tersedia.!!,neutral
+W1075,Agrowisata Tambi,"Saat perjalanan dari kota: harga tiketnya terasa terlalu mahal, mohon diperhatikan.",negative
+W1076,Agrowisata Tambi,"PAS MAMPIR SETELAH MAKAN, SAYA MEMBACA INFORMASI WISATA SEBELUM MAKAN.",neutral
+W1077,Bukit Sikunir,Saat liburan bersama keluarga dan saya memarkir kendaraan.,neutral
+W1078,Telaga Warna,Saya kurang puas karena harga tiketnya terasa terlalu mahal.,negative
+W1079,Agrowisata Tambi,PENGALAMAN KUNJUNGAN MENGECEWAKAN MENURUT SAYA.,negative
+W1080,Agrowisata Tambi,Pada kunjungan pertama saya saya merasa proses masuk ribet dan memakan waktu.,negative
+W1081,Taman Rekreasi Kalianget,saya masuk lewat antrean sekitar pukul 08.30.,neutral
+W1082,Telaga Warna,  Kesannya buruk karena informasinya kurang jelas.  ,negative
+W1083,Curug Sikarim,suasananya bikin tidak nyaman. Semoga ada perbaikan.,negative
+W1084,Telaga Menjer,"Kemarin sore, ternyata fasilitasnya terawat dengan baik, mantap.",positive
+W1085,Bukit Sikunir,pelayanannya kurang menyenangkan menurut saya.,negative
+W1086,Telaga Cebong,"Waktu liburan kemarin, pengaturan pengunjung semrawut. Saya kecewa.",negative
+W1087,Batu Pandang Ratapan Angin,"Waktu singgah sebentar, saya masuk lewat antrean, kemudian mengambil foto.",neutral
+W1088,Taman Rekreasi Kalianget,"Waktu singgah sebentar: lingkungan sekitar kurang terjaga, mohon diperhatikan.",negative
+W1089,Dieng Plateau Theater,saya membaca papan petunjuk selama kunjungan ke lokasi.,neutral
+W1090,Batu Pandang Ratapan Angin,PAS LIBUR SEKOLAH SAYA MERASA PELAYANANNYA KURANG MENYENANGKAN.,negative
+W1091,Taman Rekreasi Kalianget,"Awalnya berharap bagus, ternyata lingkungan sekitar kurang terjaga.",negative
+W1092,Telaga Cebong,  saya melihat fasilitas yang tersedia sebelum meninggalkan lokasi.  ,neutral
+W1093,Agrowisata Tambi,"Waktu rombongan kami tiba: pelayanannya kurang menyenangkan, mohon diperhatikan.",negative
+W1094,Taman Rekreasi Kalianget,  saya mengikuti jalur pengunjung selama kunjungan ke lokasi.  ,neutral
+W1095,Taman Rekreasi Kalianget,area parkir sempit dan membingungkan. Semoga ada perbaikan.,negative
+W1096,Telaga Menjer,"Pada kunjungan pertama saya, kondisi jalur terasa aman dan nyaman. Saya puas.",positive
+W1097,Taman Rekreasi Kalianget,"Tidak sesuai ekspektasi, area kunjungan kotor dan berantakan.",negative
+W1098,Dieng Plateau Theater,"Awalnya ragu, ternyata pelayanannya menyenangkan.",positive
+W1099,Telaga Menjer,saya membaca informasi wisata selama kunjungan ke lokasi.,neutral
+W1100,Batu Pandang Ratapan Angin,saya berada di area wisata sekitar pukul 08.30.,neutral
+W1101,Batu Pandang Ratapan Angin,Catatan kunjungan: aku berhenti untuk beristirahat.,neutral
+W1102,Dieng Plateau Theater,Worth it! harga tiketnya sepadan dengan pengalaman.,positive
+W1103,Telaga Menjer,"Ketika mampir pagi hari: proses masuk praktis dan lancar, terima kasih.",positive
+W1104,Telaga Warna,"tdk sesuai ekspektasi, pemandangannya kurang menarik.!!",negative
+W1105,Bukit Sikunir,"Saat akhir pekan, harga tiketnya terasa terlalu mahal. Saya kecewa.",negative
+W1106,Agrowisata Tambi,"Saat perjalanan dari kota, ternyata antreannya cepat dan teratur, mantap.",positive
+W1107,Agrowisata Tambi,,negative
+W1108,Taman Rekreasi Kalianget,Saat kunjungan kedua saya merasa area kunjungan kotor dan berantakan.,negative
+W1109,Agrowisata Tambi,Ulasan tambahan 2: saya mampir sebentar sebelum pulang.,unknown
+W1110,Taman Rekreasi Kalianget,"Waktu singgah sebentar, saya memarkir kendaraan.",neutral
+W1111,Bukit Sikunir,"saat kunjungan kedua, informasinya kurang jelas. sy kecewa.!!",negative
+W1112,Batu Pandang Ratapan Angin,"tdk menyesal datang, akses masuknya mudah dilalui.!!",positive
+W1113,Bukit Sikunir,"proses masuk praktis dan lancar, bikin pengin balik lagi.",positive
+W1114,Batu Pandang Ratapan Angin,"Catatan tambahan pengunjung nomor 8, saya datang bersama rombongan.",
+W1115,Taman Rekreasi Kalianget,"Saat akhir pekan, ternyata petunjuk arah jelas dan mudah diikuti, mantap.",positive
+W1116,Dieng Plateau Theater,"Pas libur sekolah: antreannya lama dan tidak teratur, mohon diperhatikan.",negative
+W1117,Agrowisata Tambi,,positive
+W1118,Batu Pandang Ratapan Angin,"Sekitar 14.00 WIB, saya masuk dari pintu depan.",neutral
+W1119,Curug Sikarim,pemandangannya indah bgt menurut aku.,positive
+W1120,Taman Rekreasi Kalianget,Saya kasih apresiasi karena pemandangannya indah.,positive
+W1121,Batu Pandang Ratapan Angin,kondisi jalur terasa aman dan nyaman banget menurut saya.,positive
+W1122,Curug Sikarim,Menurut aku kondisi jalur terasa aman dan nyaman; pengalamannya berkesan.,positive
+W1123,Telaga Warna,Waktu singgah sebentar saya merasa tempat istirahat kurang nyaman.,negative
+W1124,Curug Sikarim,"  Waktu datang bareng teman: proses masuk praktis dan lancar, terima kasih.  ",positive
+W1125,Batu Pandang Ratapan Angin,Kesannya baik karena pemandangannya indah.,positive
+W1126,Agrowisata Tambi,lingkungan sekitar asri dan menyegarkan. Boleh banget direkomendasikan.,positive
+W1127,Bukit Sikunir,"Pada kunjungan pertama saya, ternyata fasilitasnya terawat dengan baik, mantap.",positive
+W1128,Bukit Sikunir,"Pas libur sekolah, saya berjalan di area kunjungan.",neutral
+W1129,Telaga Menjer,MENURUT SAYA LINGKUNGAN SEKITAR KURANG TERJAGA; KUNJUNGAN JADI TIDAK MENYENANGKAN.,negative
+W1130,Bukit Sikunir,area parkir tertata rapi. Boleh banget direkomendasikan.,positive
+W1131,Taman Rekreasi Kalianget,Saya tiba bersama 6 orang dan saya melakukan kunjungan.,neutral
+W1132,Bukit Sikunir,saya melihat pemandangan selama kunjungan ke lokasi.,neutral
+W1133,Telaga Cebong,"Kecewa sih, harga tiketnya terasa terlalu mahal.",negative
+W1134,Batu Pandang Ratapan Angin,Ulasan tambahan 10: saya mampir sebentar sebelum pulang.,unknown
+W1135,Dieng Plateau Theater,Pada kunjungan pertama saya saya merasa pengaturan pengunjung semrawut.,negative
+W1136,Telaga Menjer,"Kecewa sih, petunjuk arah membingungkan.",negative
+W1137,Batu Pandang Ratapan Angin,Menurut saya antreannya lama dan tidak teratur; kunjungan jadi tidak menyenangkan.,negative
+W1138,Batu Pandang Ratapan Angin,saya melihat pengunjung lain sebelum meninggalkan lokasi.,neutral
+W1139,Taman Rekreasi Kalianget,Catatan kunjungan: saya berada di area wisata.,neutral
+W1140,Agrowisata Tambi,Waktu jalan-jalan sendiri saya merasa petugasnya ramah dan membantu.,positive
+W1141,Agrowisata Tambi,"saat liburan bersama keluarga: proses masuk praktis dan lancar, terima kasih.!!",positive
+W1142,Bukit Sikunir,"SENENG SIH, PROSES MASUK PRAKTIS DAN LANCAR.",positive
+W1143,Telaga Warna,"sekitar 10.00 wib, sy melakukan kunjungan.!!",neutral
+W1144,Curug Sikarim,"Pas mampir setelah makan, saya melihat pengunjung lain sebelum makan.",neutral
+W1145,Telaga Cebong,aku membaca informasi wisata sekitar pukul 15.30.,neutral
+W1146,Curug Sikarim,"Ketika datang siang hari: suasananya nyaman dan menyenangkan, terima kasih.",positive
+W1147,Batu Pandang Ratapan Angin,Kemarin sore saya merasa fasilitasnya terawat dengan baik.,positive
+W1148,Batu Pandang Ratapan Angin,Nggak nyangka area parkir sempit dan membingungkan. Sayang sekali.,negative
+W1149,Agrowisata Tambi,"Catatan tambahan pengunjung nomor 2, saya datang bersama rombongan.",
+W1150,Taman Rekreasi Kalianget,"Saat kunjungan kedua, ternyata petunjuk arah membingungkan, sayang.",negative
+W1151,Telaga Menjer,"waktu rombongan kami tiba, harga tiketnya sepadan dengan pengalaman. sy puas.!!",positive
+W1152,Telaga Cebong,saya melihat pemandangan setelah tiba di kawasan wisata.,neutral
+W1153,Telaga Warna,"Saat liburan bersama keluarga, informasinya kurang jelas. Saya kecewa.",negative
+W1154,Batu Pandang Ratapan Angin,"Catatan tambahan pengunjung nomor 9, saya datang bersama rombongan.",
+W1155,Bukit Sikunir,DALAM KUNJUNGAN TERSEBUT SAYA MEMBELI TIKET DI LOKET.,neutral
+W1156,Telaga Menjer,"Ketika mampir pagi hari: pelayanannya menyenangkan, terima kasih.",positive
+W1157,Dieng Plateau Theater,"Kecewa sih, lingkungan sekitar kurang terjaga.",negative
+W1158,Taman Rekreasi Kalianget,"Pada perjalanan kali ini: pengalaman kunjungan memuaskan, terima kasih.",positive
+W1159,Batu Pandang Ratapan Angin,"Pas mampir setelah makan: saya bertanya kepada petugas, lalu melanjutkan perjalanan.",neutral
+W1160,Curug Sikarim,Kesannya buruk karena petunjuk arah membingungkan.,negative
+W1161,Telaga Warna,"Pada perjalanan kali ini, harga tiketnya sepadan dengan pengalaman. Saya puas.",positive
+W1162,Telaga Cebong,,negative
+W1163,Dieng Plateau Theater,Menurut saya antreannya cepat dan teratur; pengalamannya berkesan.,positive
+W1164,Curug Sikarim,Saya kasih apresiasi karena lingkungan sekitar asri dan menyegarkan.,positive
+W1165,Curug Sikarim,saya berada di area wisata sambil menunggu teman.,neutral
+W1166,Bukit Sikunir,aku membeli tiket di loket sambil menunggu teman.,neutral
+W1167,Telaga Warna,Saat akhir pekan dan saya melewati akses masuk.,neutral
+W1168,Batu Pandang Ratapan Angin,Saya kasih apresiasi karena pengalaman kunjungan memuaskan.,positive
+W1169,Dieng Plateau Theater,"Kecewa sih, petugasnya tidak responsif.",negative
+W1170,Bukit Sikunir,Pada kunjungan pertama saya saya merasa tempat istirahat kurang nyaman.,negative
+W1171,Batu Pandang Ratapan Angin,Nggak nyangka lingkungan sekitar asri dan menyegarkan. Senang sekali!,positive
+W1172,Bukit Sikunir,"Saat kunjungan kedua, saya berada di area wisata sebelum makan.",neutral
+W1173,Curug Sikarim,"Kami sampai pukul 14.00, lalu saya melihat pengunjung lain.",neutral
+W1174,Telaga Warna,"Walaupun bisa foto-foto, kondisi jalur kurang nyaman dilalui.",negative
+W1175,Curug Sikarim,saya melakukan kunjungan sekitar pukul 14.00.,neutral
+W1176,Curug Sikarim,saya melakukan kunjungan setelah tiba di kawasan wisata.,neutral
+W1177,Taman Rekreasi Kalianget,"Waktu jalan-jalan sendiri, area parkir tertata rapi. Saya puas.",positive
+W1178,Bukit Sikunir,Kesannya baik karena area parkir tertata rapi.,positive
+W1179,Bukit Sikunir,"Pas mampir setelah makan, saya masuk dari pintu depan, kemudian mengambil foto.",neutral
+W1180,Taman Rekreasi Kalianget,"Waktu jalan-jalan sendiri, ternyata informasinya jelas dan membantu, mantap.",positive
+W1181,Batu Pandang Ratapan Angin,saya bertanya kepada petugas setelah tiba di kawasan wisata.,neutral
+W1182,Telaga Warna,Pada kunjungan pertama saya saya merasa pengaturan pengunjung tertib.,positive
+W1183,Telaga Warna,"ketika datang siang hari: lingkungan sekitar asri dan menyegarkan, terima kasih.!!",positive
+W1184,Batu Pandang Ratapan Angin,"Saat akhir pekan, area kunjungan bersih dan rapi. Saya puas.",positive
+W1185,Telaga Menjer,"Ketika mampir pagi hari, ternyata area kunjungan bersih dan rapi, mantap.",positive
+W1186,Telaga Cebong,saya masuk lewat antrean; setelah itu saya pulang.,neutral
+W1187,Taman Rekreasi Kalianget,"Seneng sih, fasilitasnya terawat dengan baik.",positive
+W1188,Telaga Warna,"Saat kunjungan kedua: saya membeli tiket di loket, lalu melanjutkan perjalanan.",neutral
+W1189,Telaga Warna,"Ketika mampir pagi hari: harga tiketnya sepadan dengan pengalaman, terima kasih.",positive
+W1190,Agrowisata Tambi,"Kecewa sih, proses masuk ribet dan memakan waktu.",negative
+W1191,Bukit Sikunir,Nggak nyangka antreannya cepat dan teratur. Senang sekali!,positive
+W1192,Telaga Menjer,"Kami sampai pukul 15.30, lalu saya masuk dari pintu depan.",neutral
+W1193,Telaga Warna,area kunjungan bersih dan rapi. Boleh bgt direkomendasikan.,positive
+W1194,Telaga Menjer,"tdk menyesal datang, kondisi jalur terasa aman dan nyaman.!!",positive
+W1195,Telaga Warna,"Yang paling mengganggu, area kunjungan kotor dan berantakan.",negative
+W1196,Telaga Warna,"Saat akhir pekan, ternyata petunjuk arah membingungkan, sayang.",negative
+W1197,Taman Rekreasi Kalianget,pengaturan pengunjung tertib banget menurut saya.,positive
+W1198,Taman Rekreasi Kalianget,Saat kunjungan kedua saya merasa akses masuknya mudah dilalui.,positive
+W1199,Bukit Sikunir,Saya kasih apresiasi karena kondisi jalur terasa aman dan nyaman.,positive
+W1200,Curug Sikarim,"Pada perjalanan kali ini, saya masuk dari pintu depan, kemudian mengambil foto.",neutral
+W1201,Bukit Sikunir,"antreannya lama dan tidak teratur, bikin kapok datang lagi.",negative
+W1202,Taman Rekreasi Kalianget,WORTH IT! PELAYANANNYA MENYENANGKAN.,positive
+W1203,Telaga Cebong,Nggak nyangka petunjuk arah membingungkan. Sayang sekali.,negative
+W1204,Batu Pandang Ratapan Angin,"pas mampir setelah makan: proses masuk praktis dan lancar, terima kasih.!!",positive
+W1205,Curug Sikarim,"  Waktu rombongan kami tiba, ternyata petunjuk arah jelas dan mudah diikuti, mantap.  ",positive
+W1206,Taman Rekreasi Kalianget,"SAAT BERKUNJUNG BULAN LALU, TERNYATA PENGALAMAN KUNJUNGAN MEMUASKAN, MANTAP.",positive
+W1207,Telaga Warna,pengalaman kunjungan mengecewakan; pengalaman jadi mengecewakan.,negative
+W1208,Batu Pandang Ratapan Angin,"Waktu singgah sebentar: pengalaman kunjungan memuaskan, terima kasih.",positive
+W1209,Curug Sikarim,proses masuk praktis dan lancar; kunjungannya terasa menyenangkan.,positive
+W1210,Dieng Plateau Theater,"Saat liburan bersama keluarga, saya berhenti untuk beristirahat sebelum makan.",neutral
+W1211,Telaga Warna,Pada kunjungan pertama saya saya merasa pengaturan pengunjung tertib.,positive
+W1212,Dieng Plateau Theater,"Ketika mampir pagi hari, saya memarkir kendaraan.",neutral
+W1213,Telaga Cebong,saya berhenti untuk beristirahat dan mencatat waktu kedatangan.,neutral
+W1214,Telaga Warna,"Pada perjalanan kali ini, aku melihat pemandangan, kemudian mengambil foto.",neutral
+W1215,Bukit Sikunir,"Sekitar 12.15 WIB, saya masuk lewat antrean.",neutral
+W1216,Dieng Plateau Theater,Saat berkunjung bulan lalu saya merasa suasananya nyaman dan menyenangkan.,positive
+W1217,Dieng Plateau Theater,,positive
+W1218,Dieng Plateau Theater,saya memarkir kendaraan sekitar pukul 12.15.,neutral
+W1219,Telaga Warna,Waktu jalan-jalan sendiri saya merasa antreannya cepat dan teratur.,positive
+W1220,Bukit Sikunir,Pada hari itu saya membaca papan petunjuk bersama rombongan.,neutral
+W1221,Taman Rekreasi Kalianget,"Walaupun bisa foto-foto, fasilitasnya kurang terawat.",negative
+W1222,Batu Pandang Ratapan Angin,KETIKA DATANG SIANG HARI SAYA MERASA KONDISI JALUR TERASA AMAN DAN NYAMAN.,positive
+W1223,Agrowisata Tambi,"Seneng sih, antreannya cepat dan teratur.",positive
+W1224,Agrowisata Tambi,"Meskipun perjalanan agak jauh, pelayanannya menyenangkan.",positive
+W1225,Bukit Sikunir,"Awalnya berharap bagus, ternyata proses masuk ribet dan memakan waktu.",negative
+W1226,Taman Rekreasi Kalianget,Saat kunjungan kedua saya merasa kondisi jalur terasa aman dan nyaman.,positive
+W1227,Taman Rekreasi Kalianget,"Yang paling aku suka, petunjuk arah jelas dan mudah diikuti.",positive
+W1228,Telaga Cebong,sy tiba bersama 4 orang dan sy masuk lewat antrean.!!,neutral
+W1229,Telaga Cebong,"Waktu jalan-jalan sendiri, saya mengamati lingkungan sekitar.",neutral
+W1230,Agrowisata Tambi,"  area parkir tertata rapi, bikin pengin balik lagi.  ",positive
+W1231,Telaga Cebong,"Kecewa sih, tempat istirahat kurang nyaman.",negative
+W1232,Taman Rekreasi Kalianget,"Waktu jalan-jalan sendiri, ternyata informasinya kurang jelas, sayang.",negative
+W1233,Taman Rekreasi Kalianget,"Saat kunjungan kedua, saya melihat pemandangan sebelum makan.",neutral
+W1234,Taman Rekreasi Kalianget,pemandangannya indah banget menurut sy.!!,positive
+W1235,Dieng Plateau Theater,"Waktu singgah sebentar, saya membaca informasi wisata, kemudian mengambil foto.",neutral
+W1236,Telaga Warna,"Saat liburan bersama keluarga, ternyata pelayanannya menyenangkan, mantap.",positive
+W1237,Telaga Menjer,"Meskipun perjalanan agak jauh, petunjuk arah jelas dan mudah diikuti.",positive
+W1238,Agrowisata Tambi,"Pada kunjungan pertama saya: saya melihat pengunjung lain, lalu melanjutkan perjalanan.",neutral
+W1239,Dieng Plateau Theater,Ketika mampir pagi hari dan saya membeli tiket di loket.,neutral
+W1240,Batu Pandang Ratapan Angin,saya melihat fasilitas yang tersedia setelah tiba di kawasan wisata.,neutral
+W1241,Telaga Cebong,"walaupun bisa foto-foto, area kunjungan kotor dan berantakan.!!",negative
+W1242,Telaga Cebong,Pada kunjungan pertama saya saya merasa kondisi jalur terasa aman dan nyaman.,positive
+W1243,Curug Sikarim,pelayanannya menyenangkan. Boleh banget direkomendasikan.,positive
+W1244,Batu Pandang Ratapan Angin,menurut sy petugasnya tdk responsif; kunjungan jadi tdk menyenangkan.!!,negative
+W1245,Dieng Plateau Theater,Nggak nyangka pemandangannya kurang menarik. Sayang sekali.,negative
+W1246,Telaga Menjer,pemandangannya kurang menarik; pengalaman jadi mengecewakan.,negative
+W1247,Telaga Cebong,"Catatan tambahan pengunjung nomor 4, saya datang bersama rombongan.",
+W1248,Bukit Sikunir,"Waktu jalan-jalan sendiri, area kunjungan bersih dan rapi. Saya puas.",positive
+W1249,Telaga Warna,SAYA TIBA BERSAMA 3 ORANG DAN SAYA MASUK LEWAT ANTREAN.,neutral
+W1250,Dieng Plateau Theater,"Seneng sih, kondisi jalur terasa aman dan nyaman.",positive
+W1251,Taman Rekreasi Kalianget,Waktu datang bareng teman saya merasa proses masuk praktis dan lancar.,positive
+W1252,Taman Rekreasi Kalianget,"  Pada perjalanan kali ini: fasilitasnya terawat dengan baik, terima kasih.  ",positive
+W1253,Taman Rekreasi Kalianget,"Awalnya berharap bagus, ternyata pelayanannya kurang menyenangkan.",negative
+W1254,Batu Pandang Ratapan Angin,Saat liburan bersama keluarga saya merasa antreannya lama dan tidak teratur.,negative
+W1255,Bukit Sikunir,Pada perjalanan kali ini dan saya melihat pengunjung lain.,neutral
+W1256,Curug Sikarim,"pengalaman kunjungan mengecewakan, bikin kapok datang lagi.",negative
+W1257,Agrowisata Tambi,"Pada kunjungan pertama saya, pelayanannya menyenangkan. Saya puas.",positive
+W1258,Batu Pandang Ratapan Angin,Dalam kunjungan tersebut saya melewati akses masuk.,neutral
+W1259,Bukit Sikunir,INFORMASINYA JELAS DAN MEMBANTU; KUNJUNGANNYA TERASA MENYENANGKAN.,positive
+W1260,Dieng Plateau Theater,"Pada kunjungan pertama saya, antreannya cepat dan teratur. Saya puas.",positive
+W1261,Telaga Cebong,"Kami sampai pukul 14.00, lalu aku membeli tiket di loket.",neutral
+W1262,Agrowisata Tambi,Saya kasih apresiasi karena akses masuknya mudah dilalui.,positive
+W1263,Telaga Menjer,"Awalnya ragu, ternyata area parkir tertata rapi.",positive
+W1264,Telaga Menjer,ketika kami tiba di lokasi sy merasa harga tiketnya sepadan dengan pengalaman.!!,positive
+W1265,Curug Sikarim,"Tidak menyesal datang, lingkungan sekitar asri dan menyegarkan.",positive
+W1266,Telaga Warna,"SEKITAR 07.00 WIB, SAYA MEMBACA PAPAN PETUNJUK.",neutral
+W1267,Batu Pandang Ratapan Angin,"Yang paling mengganggu, pengalaman kunjungan mengecewakan.",negative
+W1268,Telaga Cebong,  Nggak nyangka harga tiketnya sepadan dengan pengalaman. Senang sekali!  ,positive
+W1269,Bukit Sikunir,"Saat perjalanan dari kota, pemandangannya indah. Saya puas.",positive
+W1270,Taman Rekreasi Kalianget,"Meskipun perjalanan agak jauh, kondisi jalur terasa aman dan nyaman.",positive
+W1271,Telaga Warna,"  Saat kunjungan kedua, pelayanannya kurang menyenangkan. Saya kecewa.  ",negative
+W1272,Bukit Sikunir,"Ketika kami tiba di lokasi: pelayanannya menyenangkan, terima kasih.",positive
+W1273,Dieng Plateau Theater,"Saat liburan bersama keluarga, ternyata petunjuk arah jelas dan mudah diikuti, mantap.",positive
+W1274,Batu Pandang Ratapan Angin,"Pada perjalanan kali ini: pelayanannya menyenangkan, terima kasih.",positive
+W1275,Curug Sikarim,"Waktu datang bareng teman, akses masuknya mudah dilalui. Saya puas.",positive
+W1276,Curug Sikarim,,neutral
+W1277,Telaga Cebong,"Saat liburan bersama keluarga, fasilitasnya terawat dengan baik. Saya puas.",positive
+W1278,Taman Rekreasi Kalianget,sy berhenti untuk beristirahat sambil menunggu teman.!!,neutral
+W1279,Bukit Sikunir,"Kami sampai pukul 08.30, lalu saya membeli tiket di loket.",neutral
+W1280,Batu Pandang Ratapan Angin,"Kami sampai pukul 08.30, lalu saya melihat fasilitas yang tersedia.",neutral
+W1281,Telaga Cebong,Pas mampir setelah makan aku merasa pelayanannya menyenangkan.,positive
+W1282,Bukit Sikunir,"Saat perjalanan dari kota: saya melihat pemandangan, lalu melanjutkan perjalanan.",neutral
+W1283,Telaga Menjer,,negative
+W1284,Taman Rekreasi Kalianget,"Waktu liburan kemarin, ternyata petugasnya ramah dan membantu, mantap.",positive
+W1285,Batu Pandang Ratapan Angin,pemandangannya indah. Boleh banget direkomendasikan.,positive
+W1286,Telaga Menjer,"Yang paling saya suka, akses masuknya mudah dilalui.",positive
+W1287,Bukit Sikunir,lingkungan sekitar asri dan menyegarkan; kunjungannya terasa menyenangkan.,positive
+W1288,Agrowisata Tambi,kesannya baik karena pengaturan pengunjung tertib.!!,positive
+W1289,Telaga Menjer,Kesannya baik karena pelayanannya menyenangkan.,positive
+W1290,Batu Pandang Ratapan Angin,"Saat kunjungan kedua, informasinya kurang jelas. Saya kecewa.",negative
+W1291,Curug Sikarim,"Saat akhir pekan, ternyata tempat istirahat nyaman, mantap.",positive
+W1292,Telaga Warna,"Yang paling saya suka, kondisi jalur terasa aman dan nyaman.",positive
+W1293,Bukit Sikunir,"Waktu datang bareng teman: pemandangannya indah, terima kasih.",positive
+W1294,Telaga Cebong,"Walaupun bisa foto-foto, proses masuk ribet dan memakan waktu.",negative
+W1295,Taman Rekreasi Kalianget,"WAKTU SINGGAH SEBENTAR, PROSES MASUK PRAKTIS DAN LANCAR. SAYA PUAS.",positive
+W1296,Telaga Warna,"Waktu rombongan kami tiba, saya bertanya kepada petugas.",neutral
+W1297,Bukit Sikunir,pengalaman kunjungan memuaskan bgt menurut aku.,positive
+W1298,Telaga Cebong,"Saat akhir pekan: petunjuk arah jelas dan mudah diikuti, terima kasih.",positive
+W1299,Dieng Plateau Theater,"Pada perjalanan kali ini, ternyata lingkungan sekitar asri dan menyegarkan, mantap.",positive
+W1300,Agrowisata Tambi,pelayanannya kurang menyenangkan. Semoga ada perbaikan.,negative
+W1301,Curug Sikarim,"Waktu rombongan kami tiba, antreannya cepat dan teratur. Saya puas.",positive
+W1302,Bukit Sikunir,"Kurang worth it, tempat istirahat kurang nyaman.",negative
+W1303,Batu Pandang Ratapan Angin,Nggak nyangka fasilitasnya terawat dengan baik. Senang sekali!,positive
+W1304,Agrowisata Tambi,Catatan kunjungan: saya melihat pengunjung lain.,neutral
+W1305,Curug Sikarim,  petugasnya tidak responsif; pengalaman jadi mengecewakan.  ,negative
+W1306,Agrowisata Tambi,saya membaca papan petunjuk; setelah itu saya pulang.,neutral
+W1307,Telaga Cebong,"Waktu jalan-jalan sendiri, ternyata pengalaman kunjungan memuaskan, mantap.",positive
+W1308,Dieng Plateau Theater,"Pas mampir setelah makan: saya melihat pengunjung lain, lalu melanjutkan perjalanan.",neutral
+W1309,Telaga Menjer,saya melakukan kunjungan sebelum meninggalkan lokasi.,neutral
+W1310,Dieng Plateau Theater,proses masuk ribet dan memakan waktu. Semoga ada perbaikan.,negative
+W1311,Telaga Warna,Menurut saya proses masuk praktis dan lancar; pengalamannya berkesan.,positive
+W1312,Telaga Warna,"Pada perjalanan kali ini: pemandangannya indah, terima kasih.",positive
+W1313,Agrowisata Tambi,"Waktu liburan kemarin: pengaturan pengunjung tertib, terima kasih.",positive
+W1314,Dieng Plateau Theater,"Kami sampai pukul 08.30, lalu saya berhenti untuk beristirahat.",neutral
+W1315,Telaga Warna,Nggak nyangka informasinya kurang jelas. Sayang sekali.,negative
+W1316,Telaga Cebong,"Saat liburan bersama keluarga: saya melihat fasilitas yang tersedia, lalu melanjutkan perjalanan.",neutral
+W1317,Curug Sikarim,Pas mampir setelah makan saya merasa kondisi jalur kurang nyaman dilalui.,negative
+W1318,Telaga Cebong,"Kemarin sore, ternyata proses masuk ribet dan memakan waktu, sayang.",negative
+W1319,Taman Rekreasi Kalianget,"waktu rombongan kami tiba: antreannya cepat dan teratur, terima kasih.!!",positive
+W1320,Telaga Cebong,SAYA MENGGUNAKAN LAYANAN YANG TERSEDIA SETELAH TIBA DI KAWASAN WISATA.,neutral
+W1321,Agrowisata Tambi,saya melewati akses masuk; setelah itu saya pulang.,neutral
+W1322,Curug Sikarim,"petunjuk arah jelas dan mudah diikuti, bikin pengin balik lagi.",positive
+W1323,Agrowisata Tambi,Saat perjalanan dari kota aku merasa pengaturan pengunjung tertib.,positive
+W1324,Dieng Plateau Theater,"saat perjalanan dari kota, ternyata kondisi jalur terasa aman dan nyaman, mantap.!!",positive
+W1325,Taman Rekreasi Kalianget,Pada perjalanan kali ini saya merasa akses masuknya mudah dilalui.,positive
+W1326,Telaga Warna,informasinya jelas dan membantu. Boleh banget direkomendasikan.,positive
+W1327,Taman Rekreasi Kalianget,"Walaupun bisa foto-foto, pemandangannya kurang menarik.",negative
+W1328,Dieng Plateau Theater,harga tiketnya sepadan dengan pengalaman. Boleh bgt direkomendasikan.,positive
+W1329,Telaga Menjer,"saat liburan bersama keluarga, ternyata antreannya cepat dan teratur, mantap.!!",positive
+W1330,Curug Sikarim,"Kemarin sore: saya melewati akses masuk, lalu melanjutkan perjalanan.",neutral
+W1331,Dieng Plateau Theater,saya membaca papan petunjuk sebelum meninggalkan lokasi.,neutral
+W1332,Telaga Menjer,"Waktu singgah sebentar, tempat istirahat nyaman. Saya puas.",positive
+W1333,Telaga Cebong,"Pada perjalanan kali ini: pelayanannya kurang menyenangkan, mohon diperhatikan.",negative
+W1334,Telaga Menjer,Pada hari itu saya berada di area wisata bersama rombongan.,neutral
+W1335,Taman Rekreasi Kalianget,"Pada kunjungan pertama saya: petugasnya tidak responsif, mohon diperhatikan.",negative
+W1336,Telaga Cebong,Saya tiba bersama 5 orang dan aku melakukan kunjungan.,neutral
+W1337,Telaga Warna,"Ketika datang siang hari, saya mengikuti jalur pengunjung sebelum makan.",neutral
+W1338,Telaga Cebong,"Walaupun bisa foto-foto, area parkir sempit dan membingungkan.",negative
+W1339,Dieng Plateau Theater,Nggak nyangka informasinya jelas dan membantu. Senang sekali!,positive
+W1340,Telaga Menjer,saya melihat pemandangan; setelah itu saya pulang.,neutral
+W1341,Telaga Warna,Saya tiba bersama 4 orang dan saya mengikuti jalur pengunjung.,neutral
+W1342,Telaga Menjer,SAAT PERJALANAN DARI KOTA SAYA MERASA INFORMASINYA JELAS DAN MEMBANTU.,positive
+W1343,Bukit Sikunir,,neutral
+W1344,Telaga Menjer,petunjuk arah membingungkan. Semoga ada perbaikan.,negative
+W1345,Telaga Menjer,Menurut saya informasinya jelas dan membantu; pengalamannya berkesan.,positive
+W1346,Telaga Menjer,"Waktu jalan-jalan sendiri: pengalaman kunjungan memuaskan, terima kasih.",positive
+W1347,Taman Rekreasi Kalianget,Saat berkunjung bulan lalu saya merasa antreannya cepat dan teratur.,positive
+W1348,Telaga Menjer,"Saat kunjungan kedua, saya bertanya kepada petugas sebelum makan.",neutral
+W1349,Taman Rekreasi Kalianget,saya mengamati lingkungan sekitar dan mencatat waktu kedatangan.,neutral
+W1350,Dieng Plateau Theater,"Awalnya ragu, ternyata harga tiketnya sepadan dengan pengalaman.",positive
+W1351,Telaga Menjer,,positive
+W1352,Curug Sikarim,"Meskipun perjalanan agak jauh, area kunjungan bersih dan rapi.",positive
+W1353,Telaga Warna,"pengaturan pengunjung semrawut, bikin kapok datang lagi.",negative
+W1354,Taman Rekreasi Kalianget,saya bertanya kepada petugas; setelah itu saya pulang.,neutral
+W1355,Telaga Warna,"Tidak sesuai ekspektasi, pengalaman kunjungan mengecewakan.",negative
+W1356,Telaga Warna,Waktu datang bareng teman saya merasa area kunjungan bersih dan rapi.,positive
+W1357,Agrowisata Tambi,saya menggunakan layanan yang tersedia sekitar pukul 14.00.,neutral
+W1358,Curug Sikarim,Menurut saya kondisi jalur terasa aman dan nyaman; pengalamannya berkesan.,positive
+W1359,Curug Sikarim,sy melihat fasilitas yang tersedia selama kunjungan ke lokasi.!!,neutral
+W1360,Bukit Sikunir,"Kemarin sore: aku berhenti untuk beristirahat, lalu melanjutkan perjalanan.",neutral
+W1361,Telaga Warna,"Saat kunjungan kedua, ternyata petugasnya ramah dan membantu, mantap.",positive
+W1362,Agrowisata Tambi,saya melewati akses masuk dan mencatat waktu kedatangan.,neutral
+W1363,Curug Sikarim,"Waktu singgah sebentar: tempat istirahat kurang nyaman, mohon diperhatikan.",negative
+W1364,Curug Sikarim,Saya kurang puas karena pelayanannya kurang menyenangkan.,negative
+W1365,Curug Sikarim,Saya kurang puas karena petugasnya ga responsif.,negative
+W1366,Batu Pandang Ratapan Angin,"Waktu rombongan kami tiba, ternyata pemandangannya indah, mantap.",positive
+W1367,Taman Rekreasi Kalianget,"Waktu liburan kemarin, informasinya jelas dan membantu. Saya puas.",positive
+W1368,Bukit Sikunir,tempat istirahat kurang nyaman menurut sy.!!,negative
+W1369,Dieng Plateau Theater,Saya kasih apresiasi karena suasananya nyaman dan menyenangkan.,positive
+W1370,Telaga Cebong,"Seneng sih, harga tiketnya sepadan dengan pengalaman.",positive
+W1371,Telaga Warna,"Pas libur sekolah, fasilitasnya terawat dengan baik. Saya puas.",positive
+W1372,Agrowisata Tambi,kesannya baik karena lingkungan sekitar asri dan menyegarkan.!!,positive
+W1373,Telaga Cebong,saya mengamati lingkungan sekitar sebelum meninggalkan lokasi.,neutral
+W1374,Telaga Menjer,"Kami sampai pukul 15.30, lalu saya membeli tiket di loket.",neutral
+W1375,Telaga Warna,"Yang paling saya suka, harga tiketnya sepadan dengan pengalaman.",positive
+W1376,Taman Rekreasi Kalianget,"  Sekitar 08.30 WIB, saya melihat pemandangan.  ",neutral
+W1377,Bukit Sikunir,Ketika mampir pagi hari saya merasa informasinya jelas dan membantu.,positive
+W1378,Curug Sikarim,Catatan kunjungan: saya melihat fasilitas yang tersedia.,neutral
+W1379,Batu Pandang Ratapan Angin,area kunjungan bersih dan rapi banget menurut saya.,positive
+W1380,Telaga Cebong,,positive
+W1381,Taman Rekreasi Kalianget,Ulasan tambahan 4: saya mampir sebentar sebelum pulang.,unknown
+W1382,Telaga Menjer,sy menggunakan layanan yang tersedia dan mencatat waktu kedatangan.!!,neutral
+W1383,Telaga Menjer,saya melihat fasilitas yang tersedia; setelah itu saya pulang.,neutral
+W1384,Telaga Menjer,pada hari itu sy mengikuti jalur pengunjung bersama rombongan.!!,neutral
+W1385,Curug Sikarim,"  Awalnya ragu, ternyata pemandangannya indah.  ",positive
+W1386,Telaga Cebong,"Awalnya ragu, ternyata antreannya cepat dan teratur.",positive
+W1387,Batu Pandang Ratapan Angin,"Waktu singgah sebentar, ternyata area parkir tertata rapi, mantap.",positive
+W1388,Agrowisata Tambi,"Yang paling saya suka, petunjuk arah jelas dan mudah diikuti.",positive
+W1389,Dieng Plateau Theater,"Kurang worth it, kondisi jalur kurang nyaman dilalui.",negative
+W1390,Bukit Sikunir,sy kasih apresiasi karena tempat istirahat nyaman.!!,positive
+W1391,Taman Rekreasi Kalianget,"  Saat kunjungan kedua, ternyata antreannya cepat dan teratur, mantap.  ",positive
+W1392,Telaga Warna,"  Saat akhir pekan, saya membaca informasi wisata sebelum makan.  ",neutral
+W1393,Bukit Sikunir,Menurut saya informasinya kurang jelas; kunjungan jadi tidak menyenangkan.,negative
+W1394,Telaga Cebong,"Ketika mampir pagi hari: saya melakukan kunjungan, lalu melanjutkan perjalanan.",neutral
+W1395,Telaga Menjer,PAS LIBUR SEKOLAH SAYA MERASA AREA KUNJUNGAN BERSIH DAN RAPI.,positive
+W1396,Curug Sikarim,Saat akhir pekan saya merasa antreannya lama dan tidak teratur.,negative
+W1397,Telaga Cebong,"Sekitar 14.00 WIB, saya mengikuti jalur pengunjung.",neutral
+W1398,Telaga Warna,"Tidak menyesal datang, pengaturan pengunjung tertib.",positive
+W1399,Bukit Sikunir,antreannya lama dan tidak teratur; pengalaman jadi mengecewakan.,negative
+W1400,Curug Sikarim,Nggak nyangka tempat istirahat kurang nyaman. Sayang sekali.,negative
+W1401,Batu Pandang Ratapan Angin,Saya tiba bersama 5 orang dan aku membeli tiket di loket.,neutral
+W1402,Dieng Plateau Theater,informasinya kurang jelas; pengalaman jadi mengecewakan.!!,negative
+W1403,Curug Sikarim,"Ketika kami tiba di lokasi, saya masuk dari pintu depan sebelum makan.",neutral
+W1404,Telaga Menjer,"Pas mampir setelah makan, pelayanannya kurang menyenangkan. Saya kecewa.",negative
+W1405,Bukit Sikunir,"Saat berkunjung bulan lalu, ternyata suasananya bikin tidak nyaman, sayang.",negative
+W1406,Telaga Menjer,"  Waktu rombongan kami tiba, ternyata suasananya bikin tidak nyaman, sayang.  ",negative
+W1407,Bukit Sikunir,"Yang paling saya suka, pengaturan pengunjung tertib.",positive
+W1408,Bukit Sikunir,petugasnya ramah dan membantu. Boleh banget direkomendasikan.,positive
+W1409,Agrowisata Tambi,"Saat akhir pekan, saya masuk dari pintu depan, kemudian mengambil foto.",neutral
+W1410,Dieng Plateau Theater,"  Kami sampai pukul 12.15, lalu saya bertanya kepada petugas.  ",neutral
+W1411,Bukit Sikunir,Waktu jalan-jalan sendiri aku merasa area parkir sempit dan membingungkan.,negative
+W1412,Taman Rekreasi Kalianget,"Waktu jalan-jalan sendiri, akses masuknya sulit dilalui. Saya kecewa.",negative
+W1413,Agrowisata Tambi,"Saat akhir pekan: saya melakukan kunjungan, lalu melanjutkan perjalanan.",neutral
+W1414,Bukit Sikunir,"walaupun bisa foto-foto, suasananya bikin tdk nyaman.!!",negative
+W1415,Taman Rekreasi Kalianget,petugasnya ramah dan membantu; kunjungannya terasa menyenangkan.,positive
+W1416,Taman Rekreasi Kalianget,Saya kurang puas karena akses masuknya sulit dilalui.,negative
+W1417,Dieng Plateau Theater,  Saya kurang puas karena pengaturan pengunjung semrawut.  ,negative
+W1418,Curug Sikarim,"Saat perjalanan dari kota, ternyata pemandangannya indah, mantap.",positive
+W1419,Telaga Cebong,Catatan kunjungan: saya masuk dari pintu depan.,neutral
+W1420,Telaga Menjer,Saat berkunjung bulan lalu saya merasa akses masuknya mudah dilalui.,positive
+W1421,Agrowisata Tambi,"Waktu liburan kemarin, ternyata tempat istirahat kurang nyaman, sayang.",negative
+W1422,Agrowisata Tambi,WAKTU SINGGAH SEBENTAR SAYA MERASA PETUNJUK ARAH JELAS DAN MUDAH DIIKUTI.,positive
+W1423,Telaga Warna,"Kemarin sore, saya menggunakan layanan yang tersedia.",neutral
+W1424,Telaga Menjer,"saat kunjungan kedua, ternyata area parkir tertata rapi, mantap.!!",positive
+W1425,Batu Pandang Ratapan Angin,pelayanannya kurang menyenangkan; pengalaman jadi mengecewakan.,negative
+W1426,Agrowisata Tambi,petunjuk arah membingungkan menurut saya.,negative
+W1427,Bukit Sikunir,"Ketika kami tiba di lokasi, ternyata antreannya lama dan tidak teratur, sayang.",negative
+W1428,Bukit Sikunir,pas libur sekolah dan sy melihat fasilitas yang tersedia.!!,neutral
+W1429,Batu Pandang Ratapan Angin,"waktu singgah sebentar, lingkungan sekitar asri dan menyegarkan. sy puas.!!",positive
+W1430,Telaga Cebong,lingkungan sekitar asri dan menyegarkan banget menurut saya.,positive
+W1431,Telaga Warna,"tdk sesuai ekspektasi, petunjuk arah membingungkan.!!",negative
+W1432,Taman Rekreasi Kalianget,"Saat perjalanan dari kota, saya mengikuti jalur pengunjung, kemudian mengambil foto.",neutral
+W1433,Curug Sikarim,,neutral
+W1434,Agrowisata Tambi,"Pada kunjungan pertama saya: pengaturan pengunjung tertib, terima kasih.",positive
+W1435,Agrowisata Tambi,antreannya cepat dan teratur. Boleh banget direkomendasikan.,positive
+W1436,Taman Rekreasi Kalianget,"Ketika datang siang hari, ternyata petugasnya ramah dan membantu, mantap.",positive
+W1437,Dieng Plateau Theater,"Waktu datang bareng teman: informasinya kurang jelas, mohon diperhatikan.",negative
+W1438,Bukit Sikunir,Pas mampir setelah makan saya merasa proses masuk praktis dan lancar.,positive
+W1439,Agrowisata Tambi,"Ketika mampir pagi hari, ternyata pengaturan pengunjung semrawut, sayang.",negative
+W1440,Bukit Sikunir,Saat kunjungan kedua saya merasa tempat istirahat kurang nyaman.,negative
+W1441,Bukit Sikunir,,neutral
+W1442,Telaga Cebong,"Saat liburan bersama keluarga: fasilitasnya terawat dengan baik, terima kasih.",positive
+W1443,Telaga Cebong,Ulasan tambahan 5: saya mampir sebentar sebelum pulang.,unknown
+W1444,Taman Rekreasi Kalianget,"Seneng sih, informasinya jelas dan membantu.",positive
+W1445,Bukit Sikunir,"TIDAK MENYESAL DATANG, AKSES MASUKNYA MUDAH DILALUI.",positive
+W1446,Telaga Cebong,SAAT BERKUNJUNG BULAN LALU SAYA MERASA AKSES MASUKNYA SULIT DILALUI.,negative
+W1447,Taman Rekreasi Kalianget,"Kurang worth it, antreannya lama dan ga teratur.",negative
+W1448,Telaga Cebong,"Saat kunjungan kedua: pemandangannya indah, terima kasih.",positive
+W1449,Batu Pandang Ratapan Angin,Saat akhir pekan saya merasa petugasnya tidak responsif.,negative
+W1450,Agrowisata Tambi,"Pas mampir setelah makan, saya membaca papan petunjuk, kemudian mengambil foto.",neutral
+W1451,Dieng Plateau Theater,"Kurang worth it, antreannya lama dan tidak teratur.",negative
+W1452,Batu Pandang Ratapan Angin,"Saat liburan bersama keluarga: pengalaman kunjungan memuaskan, terima kasih.",positive
+W1453,Bukit Sikunir,"Pada kunjungan pertama saya, petunjuk arah jelas dan mudah diikuti. Saya puas.",positive
+W1454,Agrowisata Tambi,"Waktu jalan-jalan sendiri, aku membeli tiket di loket.",neutral
+W1455,Batu Pandang Ratapan Angin,Saat kunjungan kedua dan saya membaca informasi wisata.,neutral
+W1456,Telaga Menjer,Saat liburan bersama keluarga saya merasa informasinya kurang jelas.,negative
+W1457,Bukit Sikunir,"Awalnya ragu, ternyata tempat istirahat nyaman.",positive
+W1458,Dieng Plateau Theater,"Saat berkunjung bulan lalu, saya berada di area wisata, kemudian mengambil foto.",neutral
+W1459,Telaga Cebong,"pada perjalanan kali ini: pemandangannya kurang menarik, mohon diperhatikan.!!",negative
+W1460,Telaga Cebong,"Waktu liburan kemarin, saya membaca papan petunjuk, kemudian mengambil foto.",neutral
+W1461,Taman Rekreasi Kalianget,petugasnya ramah dan membantu banget menurut saya.,positive
+W1462,Bukit Sikunir,"Pas libur sekolah, saya berjalan di area kunjungan.",neutral
+W1463,Taman Rekreasi Kalianget,"Kami sampai pukul 08.30, lalu saya melihat pemandangan.",neutral
+W1464,Agrowisata Tambi,lingkungan sekitar kurang terjaga menurut saya.,negative
+W1465,Batu Pandang Ratapan Angin,"  akses masuknya mudah dilalui, bikin pengin balik lagi.  ",positive
+W1466,Dieng Plateau Theater,"KEMARIN SORE, TERNYATA FASILITASNYA KURANG TERAWAT, SAYANG.",negative
+W1467,Bukit Sikunir,"Kami sampai pukul 14.00, lalu saya melakukan kunjungan.",neutral
+W1468,Taman Rekreasi Kalianget,"Kemarin sore, ternyata pemandangannya indah, mantap.",positive
+W1469,Agrowisata Tambi,"Kurang worth it, pengaturan pengunjung semrawut.",negative
+W1470,Telaga Warna,Pada kunjungan pertama saya dan saya bertanya kepada petugas.,neutral
+W1471,Curug Sikarim,Menurut saya akses masuknya mudah dilalui; pengalamannya berkesan.,positive
+W1472,Bukit Sikunir,saya berjalan di area kunjungan sambil menunggu teman.,neutral
+W1473,Telaga Cebong,AREA PARKIR SEMPIT DAN MEMBINGUNGKAN MENURUT SAYA.,negative
+W1474,Taman Rekreasi Kalianget,harga tiketnya sepadan dengan pengalaman; kunjungannya terasa menyenangkan.,positive
+W1475,Bukit Sikunir,"WAKTU DATANG BARENG TEMAN: SUASANANYA BIKIN TIDAK NYAMAN, MOHON DIPERHATIKAN.",negative
+W1476,Telaga Warna,harga tiketnya sepadan dengan pengalaman. Boleh banget direkomendasikan.,positive
+W1477,Batu Pandang Ratapan Angin,"Kemarin sore: pelayanannya menyenangkan, terima kasih.",positive
+W1478,Taman Rekreasi Kalianget,"Saat akhir pekan, proses masuk ribet dan memakan waktu. Saya kecewa.",negative
+W1479,Curug Sikarim,saya melihat fasilitas yang tersedia sekitar pukul 14.00.,neutral
+W1480,Taman Rekreasi Kalianget,Nggak nyangka suasananya nyaman dan menyenangkan. Senang sekali!,positive
+W1481,Telaga Menjer,"Seneng sih, area parkir tertata rapi.",positive
+W1482,Dieng Plateau Theater,"Seneng sih, pelayanannya menyenangkan.",positive
+W1483,Dieng Plateau Theater,"Saat perjalanan dari kota: petugasnya ramah dan membantu, terima kasih.",positive
+W1484,Batu Pandang Ratapan Angin,kondisi jalur terasa aman dan nyaman; kunjungannya terasa menyenangkan.,positive
+W1485,Bukit Sikunir,Waktu singgah sebentar saya merasa area parkir sempit dan membingungkan.,negative
+W1486,Curug Sikarim,Saya kasih apresiasi karena proses masuk praktis dan lancar.,positive
+W1487,Taman Rekreasi Kalianget,"Saat kunjungan kedua, saya membaca informasi wisata sebelum makan.",neutral
+W1488,Telaga Cebong,Waktu jalan-jalan sendiri dan saya masuk dari pintu depan.,neutral
+W1489,Agrowisata Tambi,"Pada kunjungan pertama saya, saya berhenti untuk beristirahat, kemudian mengambil foto.",neutral
+W1490,Bukit Sikunir,"Pada kunjungan pertama saya, ternyata informasinya kurang jelas, sayang.",negative
+W1491,Telaga Menjer,DALAM KUNJUNGAN TERSEBUT SAYA MEMARKIR KENDARAAN.,neutral
+W1492,Bukit Sikunir,Saya kurang puas karena kondisi jalur kurang nyaman dilalui.,negative
+W1493,Telaga Menjer,"Kurang worth it, harga tiketnya terasa terlalu mahal.",negative
+W1494,Telaga Warna,"Pada kunjungan pertama saya, area parkir tertata rapi. Saya puas.",positive
+W1495,Taman Rekreasi Kalianget,"Kemarin sore, pengaturan pengunjung semrawut. Saya kecewa.",negative
+W1496,Bukit Sikunir,"Waktu datang bareng teman: pengaturan pengunjung tertib, terima kasih.",positive
+W1497,Agrowisata Tambi,Pada kunjungan pertama saya saya merasa proses masuk praktis dan lancar.,positive
+W1498,Dieng Plateau Theater,saya bertanya kepada petugas sekitar pukul 14.00.,neutral
+W1499,Telaga Warna,Nggak nyangka pengalaman kunjungan memuaskan. Senang sekali!,positive
+W1500,Telaga Cebong,"TIDAK MENYESAL DATANG, INFORMASINYA JELAS DAN MEMBANTU.",positive
